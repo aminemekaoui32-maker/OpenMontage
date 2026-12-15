@@ -2,7 +2,7 @@
 import json, re, subprocess, sys
 DUR = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "output/voice_clean.wav"],
                                  capture_output=True, text=True).stdout) + 0.5, 3)
-MUSIC_IN, MUSIC_GAIN = 1.8, -13.5
+MUSIC_IN, MUSIC_GAIN = 1.8, -11.0
 # (file, start seconds, gain dB) - whooshes are centred on the section cuts
 CUES = [("impact", 0.05, -10), ("power_down", 3.45, -17),
         ("whoosh", 10.12 - 0.22, -8), ("whoosh", 20.25 - 0.22, -8), ("whoosh", 31.98, -8),
