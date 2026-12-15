@@ -116,3 +116,11 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# TSMC video: raw downloaded footage (~1 GB, re-fetchable via scripts/tsmc + output/credits.txt)
+assets/footage/px_*.mp4
+assets/footage/nasa_*.jpg
+assets/footage/naturalearth/
+assets/music/Controlled_Chaos.mp3
+assets/music/The_Complex.mp3
+tsmc/.hyperframes/
