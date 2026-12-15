@@ -1,0 +1,55 @@
+CREDITS — TSMC short (dr3lach / دكتور علاش)
+============================================================
+
+VOICE
+- Narration: ArabyVoice text-to-speech (https://arabyvoice.com), voice ID 57e4df3d-1803-5cfb-9be6-84c9430275ea, generated with the channel's own ArabyVoice account.
+
+FOOTAGE — Pixabay (Pixabay Content License: free for commercial use, no attribution required; credited anyway)
+- [s01] earth at night (hook + title) | https://pixabay.com/videos/id-211986/ | by Nerd_Nonsense | Pixabay Content License
+- [s02] phone in hand, powers off | https://pixabay.com/videos/id-47743/ | by crew_jak | Pixabay Content License
+- [s03] night traffic light trails | https://pixabay.com/videos/id-190486/ | by Mistir_F | Pixabay Content License
+- [s04] missile launch | https://pixabay.com/videos/id-344996/ | by SurkhabAhmad-786 | Pixabay Content License
+- [s05] glass tower (not Apple) | https://pixabay.com/videos/id-200933/ | by antonlukin | Pixabay Content License
+- [s06] server aisle (not Google) | https://pixabay.com/videos/id-391370/ | by lazarosv | Pixabay Content License
+- [s07] Kaohsiung, Taiwan aerial | https://pixabay.com/videos/id-174358/ | by hagemann_one | Pixabay Content License
+- [s10] chip macro | https://pixabay.com/videos/id-362312/ | by doktorkleinmusic | Pixabay Content License
+- [s11] chip/PCB macro (wafer fallback) | https://pixabay.com/videos/id-311332/ | by doktorkleinmusic | Pixabay Content License
+- [s13] robot arm in cleanroom | https://pixabay.com/videos/id-88223/ | by Digital_Expert | Pixabay Content License
+- [s15] Taiwan coast aerial (Keelung) | https://pixabay.com/videos/id-273657/ | by Life_Notes | Pixabay Content License
+- [s16] US flag | https://pixabay.com/videos/id-56729/ | by motionstock | Pixabay Content License
+- [s17] China flag | https://pixabay.com/videos/id-57237/ | by motionstock | Pixabay Content License
+- [s18] data center corridor | https://pixabay.com/videos/id-345428/ | by WhiteHatDesigner | Pixabay Content License
+- [s19] glowing PC fan + 63.5% counter | https://pixabay.com/videos/id-8064/ | by Felix-Mittermeier | Pixabay Content License
+- [s20] server LEDs + 17B counter | https://pixabay.com/videos/id-316854/ | by Solarselle77 | Pixabay Content License
+- [s23] container port (crisis) | https://pixabay.com/videos/id-24255/ | by bellergy | Pixabay Content License
+- [s24] market crash chart | https://pixabay.com/videos/id-33805/ | by Gam-Ol | Pixabay Content License
+- [s25] desert (Arizona-like) | https://pixabay.com/videos/id-284566/ | by antonlukin | Pixabay Content License
+- [s26] crane over construction | https://pixabay.com/videos/id-206315/ | by fokus_media | Pixabay Content License
+- [s27] Earth from space | https://pixabay.com/videos/id-204738/ | by Vlad_Aivazovsky | Pixabay Content License
+
+IMAGES — NASA Image and Video Library (public domain, NASA media usage guidelines; no endorsement implied)
+- [s09, s28] iss072e435710 'The Taiwan Strait separates China's southeast coast from Taiwan' | https://images.nasa.gov/details/iss072e435710 | NASA Johnson Space Center (ISS crew photo) | Public domain
+  (same photo as Wikimedia Commons File:The Taiwan Strait separates China's southeast coast from Taiwan (iss072e435710).jpg)
+- [s22] iss073e0983013 'The Taiwan Strait separates the eastern coast of China's Fujian Province…' | https://images.nasa.gov/details/iss073e0983013 | NASA Johnson Space Center | Public domain
+- [s12, s14] GRC-2019-C-01286 'Laboratory researcher suits up for work in a research clean room' | https://images.nasa.gov/details/GRC-2019-C-01286 | NASA/GRC/Bridget Caswell | Public domain
+
+MAP DATA
+- [s08, s21] Country outlines: Natural Earth 1:50m Admin 0 Countries | https://www.naturalearthdata.com/ (via https://github.com/nvkelso/natural-earth-vector) | Public domain. Map drawn for this video.
+
+MUSIC
+- "Decisions" by Kevin MacLeod (incompetech.com) | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decisions.mp3 | CC BY 4.0 | https://creativecommons.org/licenses/by/4.0/
+  Attribution (ready to paste): "Decisions" Kevin MacLeod (incompetech.com) — Licensed under Creative Commons: By Attribution 4.0 License http://creativecommons.org/licenses/by/4.0/
+  (Not used, auditioned only: "The Complex", "Controlled Chaos" — Kevin MacLeod, CC BY 4.0)
+
+SOUND EFFECTS
+- whoosh, riser, impact, pop, power_down: synthesized for this video (scripts/tsmc/make_sfx.py, numpy + FFmpeg). Original work, no third-party rights.
+
+FONTS
+- Cairo Bold / Black — The Cairo Project Authors (https://github.com/Gue3bara/Cairo) | SIL Open Font License 1.1 (assets/fonts/OFL.txt) | via Google Fonts
+- Lalezar (embedded in the logo SVG) — The Lalezar Project Authors (https://github.com/BornaIz/Lalezar) | SIL Open Font License 1.1 | via Google Fonts
+
+BRAND
+- dr3lach logo & watermark: https://github.com/aminemekaoui32-maker/dr3lach-assets (channel's own assets)
+
+TOOLS
+- HyperFrames (HTML-to-video), FFmpeg, faster-whisper (alignment), GSAP.
