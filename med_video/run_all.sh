@@ -10,15 +10,15 @@ MODE=${1:-voice}
 [ -f assets/footage/hook_salt.mp4 ] || $PY med_video/fetch_footage.py "${TMPDIR:-/tmp}/med_raw"
 [ -f assets/music/music.mp3 ] || { $PY med_video/fetch_audio.py; cp assets/music/cand2.mp3 assets/music/music.mp3; }
 if [ "$MODE" = voice ]; then
-  $PY med_video/tts_arabyvoice.py med_video/script.txt output/voice_raw.wav           # stage 1
+  $PY med_video/tts_arabyvoice.py ${SCRIPT:-med_video/script_v2.txt} output/voice_raw.wav           # stage 1
   NF=$(ffmpeg -hide_banner -nostats -i output/voice_raw.wav -af astats=measure_overall=Noise_floor:measure_perchannel=0 -f null - 2>&1 | grep -oE "Noise floor dB: -?[0-9.inf]+" | awk '{print $4}')
   NR=12; [[ "$NF" == "-inf" ]] || awk "BEGIN{exit !($NF < -70)}" && NR=4                # clean TTS: gentle NR, no artifacts
   med_video/enhance.sh output/voice_raw.wav output/voice_clean.wav $NR               # stage 1.5
   $PY med_video/fit_duration.py output/voice_clean.wav output/voice_final.wav output/duration_report.json  # 1.6
-  $PY med_video/timeline.py align med_video/script.txt output/voice_final.wav output/timeline.json        # 2
+  $PY med_video/timeline.py align ${SCRIPT:-med_video/script_v2.txt} output/voice_final.wav output/timeline.json        # 2
   VOICE="--voice output/voice_final.wav"
 else
-  $PY med_video/timeline.py estimate med_video/script.txt output/timeline.json --duration 58.5
+  $PY med_video/timeline.py estimate ${SCRIPT:-med_video/script_v2.txt} output/timeline.json --duration 58.5
   VOICE=""
 fi
 $PY med_video/build_composition.py output/timeline.json /dev/null --grade 2>/dev/null || true   # cuts.json for the mix

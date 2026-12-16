@@ -22,5 +22,5 @@ L += ["OTHER", "-" * 60,
       "Fonts: Cairo (Bold, Black) and Lalezar — Google Fonts, SIL Open Font License 1.1",
       "Logo & character: دكتور علاش — github.com/aminemekaoui32-maker/dr3lach-assets",
       "Maps 'Messinian salinity crisis' stages: Wikimedia Commons, CC BY-SA 3.0 (see entries above)",
-      "Voice: ArabyVoice (voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea) — see SUMMARY for status", ""]
+      "Voice: ArabyVoice (voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea) , script v2 (med_video/script_v2.txt)", ""]
 open("output/credits.txt", "w").write("\n".join(L)); print(len(L), "lines")
