@@ -1,2 +1,11 @@
 .env
 *.env
+.agents/
+.claude/
+skills-lock.json
+# re-downloadable by scripts/prepare_footage.py and the search scripts
+assets/footage/raw_*
+assets/footage/_candidates/*.jpg
+assets/music/_candidates/*.mp3
+.hyperframes/
+renders/
