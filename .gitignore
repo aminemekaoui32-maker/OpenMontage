@@ -116,3 +116,11 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# med_video production: large/regenerable media (footage is re-downloadable via med_video/fetch_footage.py)
+assets/footage/
+assets/music/cand*.mp3
+med_video/hf/assets/footage/
+med_video/hf/assets/audio/
+med_video/maps/node_modules/
+med_video/hf/.hyperframes/

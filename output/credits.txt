@@ -1,0 +1,196 @@
+CREDITS — med_60s.mp4 (البحر الأبيض المتوسط نشف!)
+============================================================
+
+VIDEO & IMAGES
+------------------------------------------------------------
+[climax_breakers] Pixabay
+  URL: https://pixabay.com/videos/id-160767/
+  Author: CREY_zz
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_coast] Pixabay
+  URL: https://pixabay.com/videos/id-31926/
+  Author: 2427999
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_falls] Pixabay
+  URL: https://pixabay.com/videos/id-76681/
+  Author: xat-ch
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_floodmap] Original map drawn for this video (med_video/maps/gen_maps.mjs)
+  URL: https://www.naturalearthdata.com/ (land data via the world-atlas npm package)
+  Author: Natural Earth (data); map design for this video
+  License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
+
+[climax_gibaerial] Pixabay
+  URL: https://pixabay.com/videos/id-119181/
+  Author: RomanDiesel
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_gibiss] NASA Image and Video Library
+  URL: https://images.nasa.gov/details/iss074e0425752
+  Author: NASA / JSC
+  License: Public domain (NASA media usage guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+[climax_gibspace] NASA Image and Video Library
+  URL: https://images.nasa.gov/details/iss071e414110
+  Author: NASA / JSC
+  License: Public domain (NASA media usage guidelines) (https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+[climax_niagara] Pixabay
+  URL: https://pixabay.com/videos/id-28707/
+  Author: NorthBoundDrones
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_torrent] Pixabay
+  URL: https://pixabay.com/videos/id-333338/
+  Author: Engin_Akyurt
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[climax_waves] Pixabay
+  URL: https://pixabay.com/videos/id-191093/
+  Author: Valentin_Aleksandrov
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[hook2_storm] Pixabay
+  URL: https://pixabay.com/videos/id-215347/
+  Author: adege
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[hook2_wave] Pixabay
+  URL: https://pixabay.com/videos/id-201766/
+  Author: JoshuaWoroniecki
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[hook_salt] Pixabay
+  URL: https://pixabay.com/videos/id-128114/
+  Author: antonlukin
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[hook_space] Wikimedia Commons
+  URL: https://commons.wikimedia.org/wiki/File:Mediterranean_Sea_16.61811E_38.99124N.jpg
+  Author: of the modification : Eric Gaba (Sting)
+  License: Public domain
+
+[hook_walk] Pixabay
+  URL: https://pixabay.com/videos/id-290118/
+  Author: WhiteHatDesigner
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[outro_sunset] Pixabay
+  URL: https://pixabay.com/videos/id-223459/
+  Author: TonyDias7
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[outro_swim] Pixabay
+  URL: https://pixabay.com/videos/id-263305/
+  Author: conghuynh8
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_canal] Original map drawn for this video (med_video/maps/gen_maps.mjs)
+  URL: https://www.naturalearthdata.com/ (land data via the world-atlas npm package)
+  Author: Natural Earth (data); map design for this video
+  License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
+
+[story_cracked] Pixabay
+  URL: https://pixabay.com/videos/id-89771/
+  Author: Amirirani
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_crust] Pixabay
+  URL: https://pixabay.com/videos/id-314358/
+  Author: LynX_BGW
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_crystals] Pixabay
+  URL: https://pixabay.com/videos/id-251905/
+  Author: DragonPiao
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_drymap] Original map drawn for this video (med_video/maps/gen_maps.mjs)
+  URL: https://www.naturalearthdata.com/ (land data via the world-atlas npm package)
+  Author: Natural Earth (data); map design for this video
+  License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
+
+[story_map] Original map drawn for this video (med_video/maps/gen_maps.mjs)
+  URL: https://www.naturalearthdata.com/ (land data via the world-atlas npm package)
+  Author: Natural Earth (data); map design for this video
+  License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
+
+[story_rif] Pixabay
+  URL: https://pixabay.com/videos/id-149735/
+  Author: AnitaLB
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_seabed] Pixabay
+  URL: https://pixabay.com/videos/id-128689/
+  Author: antonlukin
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+[story_sun] Pixabay
+  URL: https://pixabay.com/videos/id-34623/
+  Author: adege
+  License: Pixabay Content License (https://pixabay.com/service/license-summary/)
+
+MUSIC & SOUND EFFECTS (Openverse)
+------------------------------------------------------------
+[music candidate (not used)] assets/music/cand3.mp3
+  Title: Epic Trailer Background Music
+  Author: Migfus20 (freesound)
+  URL: https://freesound.org/people/Migfus20/sounds/560454
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Attribution: "Epic Trailer Background Music" by Migfus20, licensed under CC BY 4.0 — https://freesound.org/people/Migfus20/sounds/560454
+
+[SFX] assets/sfx/whoosh.mp3
+  Title: Swosh swoosh whoosh air sound, free, high quality
+  Author: qubodup (freesound)
+  URL: https://freesound.org/people/qubodup/sounds/60026
+  License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+[SFX] assets/sfx/impact.mp3
+  Title: Deep Cinematic Impact
+  Author: MeijstroAudio (freesound)
+  URL: https://freesound.org/people/MeijstroAudio/sounds/377303
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Attribution: "Deep Cinematic Impact" by MeijstroAudio, licensed under CC BY 4.0 — https://freesound.org/people/MeijstroAudio/sounds/377303
+
+[SFX] assets/sfx/riser.mp3
+  Title: Risers - Horror Whooshes Tension Builder 1.mp3
+  Author: original_sound (freesound)
+  URL: https://freesound.org/people/original_sound/sounds/494981
+  License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Attribution: "Risers - Horror Whooshes Tension Builder 1.mp3" by original_sound, licensed under CC BY 3.0 — https://freesound.org/people/original_sound/sounds/494981
+
+[SFX] assets/sfx/wind.mp3
+  Title: desertwind1FINAL.wav
+  Author: slugzilla (freesound)
+  URL: https://freesound.org/people/slugzilla/sounds/112296
+  License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+[music candidate (not used)] assets/music/cand1.mp3
+  Title: Emotional Dramatic Theme
+  Author: tyops (freesound)
+  URL: https://freesound.org/people/tyops/sounds/436060
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Attribution: "Emotional Dramatic Theme" by tyops, licensed under CC BY 4.0 — https://freesound.org/people/tyops/sounds/436060
+
+[MUSIC (used)] assets/music/cand2.mp3
+  Title: Dramatic Increasing
+  Author: tyops (freesound)
+  URL: https://freesound.org/people/tyops/sounds/415123
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Attribution: "Dramatic Increasing" by tyops, licensed under CC BY 4.0 — https://freesound.org/people/tyops/sounds/415123
+
+[SFX] assets/sfx/water_rush.mp3
+  Title: NIAGARA WATERS ROARING.mp3
+  Author: KevinT1001 (freesound)
+  URL: https://freesound.org/people/KevinT1001/sounds/379905
+  License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+OTHER
+------------------------------------------------------------
+Fonts: Cairo (Bold, Black) and Lalezar — Google Fonts, SIL Open Font License 1.1
+Logo & character: دكتور علاش — github.com/aminemekaoui32-maker/dr3lach-assets
+Maps 'Messinian salinity crisis' stages: Wikimedia Commons, CC BY-SA 3.0 (see entries above)
+Voice: ArabyVoice (voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea) — see SUMMARY for status
