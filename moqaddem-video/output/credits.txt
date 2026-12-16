@@ -1,0 +1,100 @@
+CREDITS — moqaddem.mp4 (الداخلية كتحيد الطابع للمقدمين)
+============================================================
+
+VOICE
+  ArabyVoice (api.arabyvoice.com), voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea, generated once (1 successful call).
+
+NEWS SOURCE
+  Hespress (reported, citing sources). Hespress logo NOT used; text label only "حسب هسبريس".
+
+FOOTAGE / IMAGES (vertical crop, graded)
+
+  [s01] 0.00-1.90s  hands counting cash (no faces)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-172892/ | Author: rashed7671 | License: Pixabay Content License
+  [s02] 1.90-3.83s  hand searching paper files
+     Source: Pixabay | URL: https://pixabay.com/videos/id-349087/ | Author: MuhammadAhmad10 | License: Pixabay Content License
+  [s03] 3.83-6.40s  official documents with stamps, overhead
+     Source: Pixabay | URL: https://pixabay.com/videos/id-212509/ | Author: MaxMedyk | License: Pixabay Content License
+  [s04] 6.40-9.64s  administrative office desk
+     Source: Pixabay | URL: https://pixabay.com/videos/id-170068/ | Author: ugotronic74 | License: Pixabay Content License
+  [s05] 9.64-11.46s  archive corridor
+     Source: Pixabay | URL: https://pixabay.com/videos/id-204243/ | Author: Surajhappy | License: Pixabay Content License
+  [s06] 11.46-13.72s  rubber stamp on documents (still)
+     Source: Pixabay | URL: https://pixabay.com/photos/stamp-table-pen-financial-4969581/ | Author: ds_30 | License: Pixabay Content License
+  [s07] 13.72-15.93s  binders / files
+     Source: Pixabay | URL: https://pixabay.com/videos/id-87146/ | Author: tolomedia43 | License: Pixabay Content License
+  [s08] 15.93-18.35s  Casablanca skyline from above
+     Source: Pixabay | URL: https://pixabay.com/videos/id-35184/ | Author: maroceditor | License: Pixabay Content License
+  [s09] 18.35-20.82s  Moroccan popular alley
+     Source: Pixabay | URL: https://pixabay.com/videos/id-137535/ | Author: Natures_Embrace | License: Pixabay Content License
+  [s10] 20.82-23.82s  hand writing on paper
+     Source: Pixabay | URL: https://pixabay.com/videos/id-131989/ | Author: Dx21 | License: Pixabay Content License
+  [s11] 23.82-25.64s  Marrakech, Jemaa el-Fna wide high shot
+     Source: Pixabay | URL: https://pixabay.com/videos/id-137321/ | Author: Natures_Embrace | License: Pixabay Content License
+  [s12] 25.64-28.13s  rooftop construction, brick walls (aerial)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-50044/ | Author: mariancroitoru | License: Pixabay Content License
+  [s13] 28.13-30.23s  scales of justice, dark (vertical)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-378970/ | Author: u_e0075or1cv | License: Pixabay Content License
+  [s14] 30.23-32.59s  archive corridor, figure walking
+     Source: Pixabay | URL: https://pixabay.com/videos/id-329307/ | Author: u_8gsy6544ad | License: Pixabay Content License
+  [s15] 32.59-34.36s  stack of paper files on a desk
+     Source: Pixabay | URL: https://pixabay.com/videos/id-371018/ | Author: ImageCircle | License: Pixabay Content License
+  [s16] 34.36-36.08s  lady justice statue
+     Source: Pixabay | URL: https://pixabay.com/videos/id-198896/ | Author: Roque_dg | License: Pixabay Content License
+  [s17] 36.08-38.34s  court gavel
+     Source: Pixabay | URL: https://pixabay.com/videos/id-254922/ | Author: Mohamed_hassan | License: Pixabay Content License
+  [s18] 38.34-39.90s  calm Moroccan street with tram (vertical)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-206831/ | Author: haithamsardi | License: Pixabay Content License
+  [s19] 39.90-40.95s  ordinary people walking (feet)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-44860/ | Author: FlorenceCdeM | License: Pixabay Content License
+  [s20] 40.95-42.01s  Moroccan flag
+     Source: Pixabay | URL: https://pixabay.com/videos/id-251655/ | Author: Premium_flag | License: Pixabay Content License
+  [s21] 42.01-43.90s  person waiting (silhouette)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-363063/ | Author: flutie8211 | License: Pixabay Content License
+  [s22] 43.90-45.80s  clock
+     Source: Pixabay | URL: https://pixabay.com/videos/id-37006/ | Author: Conserjedeluniverso | License: Pixabay Content License
+  [s23] 45.80-47.73s  blank paper
+     Source: Pixabay | URL: https://pixabay.com/videos/id-170043/ | Author: MonitorFantasma | License: Pixabay Content License
+  [s24] 47.73-51.94s  smartphone on table (notification overlay added)
+     Source: Pixabay | URL: https://pixabay.com/videos/id-304045/ | Author: VirtualZero | License: Pixabay Content License
+
+  Note: Pixabay Content License = free to use, no attribution required (given anyway).
+  Wikimedia Commons was tried for Casablanca / Marrakech aerials but its API returned HTTP 429 (rate limit) on every attempt;
+  real Pixabay footage of Casablanca (s08) and Marrakech Jemaa el-Fna (s11) was used instead.
+
+MUSIC
+
+  "Thriller Ambient" by unfa — CC0 1.0
+     https://freesound.org/people/unfa/sounds/157133  (via Openverse; file https://cdn.freesound.org/previews/157/157133_1038806-hq.mp3)
+  + a soft 100 BPM pulse synthesized with FFmpeg (aevalsrc) layered under it (no license needed).
+
+SOUND EFFECTS (via Openverse)
+
+  cash         "counting 5 bills.wav" by keweldog — CC0 1.0
+     https://freesound.org/people/keweldog/sounds/181763
+  stamp        "17_stamp, rubber, plastic.wav" by 15FPanska_KristynaHaupt — CC0 1.0
+     https://freesound.org/people/15FPanska_KristynaHaupt/sounds/461888
+  paper        "Paper Rustle" by BenjaminNelan — CC0 1.0
+     https://freesound.org/people/BenjaminNelan/sounds/353125
+  gavel        "Gavel on wooden desk" by Aerny — CC0 1.0
+     https://freesound.org/people/Aerny/sounds/618138
+  whoosh       "Swipe Whoosh" by qubodup — CC0 1.0
+     https://freesound.org/people/qubodup/sounds/60007
+  riser        "Riser" by Rizzard — CC0 1.0
+     https://freesound.org/people/Rizzard/sounds/561207
+  notification "Phone Notification" by PearceWilsonKing — CC0 1.0
+     https://freesound.org/people/PearceWilsonKing/sounds/413691
+  stamp: real stamp hit layered with a 70 Hz thump synthesized in FFmpeg.
+
+READY-TO-PASTE ATTRIBUTION (CC-BY items)
+
+  None — every music/SFX file used is CC0 (public domain). No attribution line is required.
+
+FONTS (SIL Open Font License 1.1, Google Fonts)
+  Lalezar (Borna Izadpanah), Tajawal (Boutros Fonts), Alexandria (Mohamed Gaber); Cairo kept as fallback.
+
+LOGO
+  dr3lach-watermark.svg from github.com/aminemekaoui32-maker/dr3lach-assets (channel's own asset).
+
+ANIMATION ENGINE
+  HyperFrames 0.10.46 + GSAP 3.15.0 (GreenSock standard license).

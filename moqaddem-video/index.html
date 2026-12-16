@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Lalezar"; src: url("assets/fonts/Lalezar-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Tajawal"; src: url("assets/fonts/Tajawal-ExtraBold.ttf") format("truetype"); font-weight: 800; }
+@font-face { font-family: "Tajawal"; src: url("assets/fonts/Tajawal-Black.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "Alexandria"; src: url("assets/fonts/Alexandria-VF.ttf") format("truetype"); font-weight: 100 900; }
+:root { --red: #C1272D; --yellow: #F5B700; --ink: #ffffff; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; direction: rtl; }
+.kb { position: absolute; inset: 0; overflow: hidden; }
+.kb video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#shade-top { position: absolute; left: 0; top: 0; width: 1080px; height: 420px; z-index: 40;
+  background: linear-gradient(to bottom, rgba(0,0,0,.55), rgba(0,0,0,0)); }
+#shade-bottom { position: absolute; left: 0; bottom: 0; width: 1080px; height: 900px; z-index: 40;
+  background: linear-gradient(to top, rgba(0,0,0,.62) 0%, rgba(0,0,0,.35) 55%, rgba(0,0,0,0) 100%); }
+#logo { position: absolute; top: 120px; right: 56px; width: 150px; height: 150px; z-index: 90; }
+/* title card */
+#title { position: absolute; left: 0; top: 640px; width: 1080px; z-index: 70; text-align: center; }
+#title .t-in { display: block; padding: 0 90px; font-family: "Lalezar"; font-size: 132px; line-height: 1.18; color: #fff;
+  text-shadow: 0 6px 0 #000, 0 10px 28px rgba(0,0,0,.85), 0 0 2px #000; }
+#title .red { color: var(--red); }
+/* lower third */
+#lt { position: absolute; right: 90px; top: 1010px; z-index: 72; }
+#lt .lt-bar { display: inline-block; background: var(--red); padding: 16px 34px 20px; border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.45); transform-origin: right center; }
+#lt .lt-txt { display: block; font-family: "Alexandria"; font-weight: 800; font-size: 46px; color: #fff; line-height: 1.2; }
+/* region labels */
+.region { position: absolute; right: 90px; top: 330px; z-index: 72; }
+.region .r-in { display: inline-flex; align-items: center; gap: 16px; background: rgba(10,10,10,.78);
+  border-right: 10px solid var(--red); padding: 14px 28px 16px; border-radius: 6px; }
+.region .r-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--yellow); }
+.region .r-txt { font-family: "Alexandria"; font-weight: 800; font-size: 40px; color: #fff; }
+/* big stamped words */
+.bigword { position: absolute; left: 0; top: 600px; width: 1080px; z-index: 75; text-align: center; }
+.bigword .bw-in { display: inline-block; font-family: "Lalezar"; font-size: 210px; line-height: 1.1; color: var(--red);
+  padding: 10px 60px 0; border: 14px solid var(--red); border-radius: 18px; background: rgba(255,255,255,.88);
+  box-shadow: 0 0 0 6px rgba(255,255,255,.88), 0 20px 50px rgba(0,0,0,.6); }
+/* captions */
+#captions { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 80; pointer-events: none; }
+.cap { position: absolute; left: 130px; width: 820px; bottom: 520px; text-align: center; }
+.cap .c-in { display: block; font-family: "Tajawal"; font-weight: 800; font-size: 76px; line-height: 1.32; color: #fff;
+  -webkit-text-stroke: 10px #000; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,.55); }
+.cap .w { display: inline-block; margin: 0 6px; }
+.cap .kw { margin: 0 22px; }
+.cap .kw { color: var(--yellow); font-weight: 900; font-size: 1.16em; }
+/* call to action */
+#cta { position: absolute; left: 0; top: 700px; width: 1080px; z-index: 78; text-align: center; }
+#cta .cta-row { display: inline-flex; align-items: center; gap: 30px; direction: rtl; }
+#cta .btn { display: inline-block; background: var(--red); color: #fff; font-family: "Lalezar"; font-size: 118px; line-height: 1;
+  padding: 34px 70px 22px; border-radius: 26px; box-shadow: 0 12px 0 #7d151a, 0 24px 50px rgba(0,0,0,.55); }
+#cta .bell { width: 150px; height: 150px; transform-origin: 50% 10%; }
+#notif { position: absolute; left: 70px; top: 360px; width: 940px; z-index: 85; }
+#notif .n-in { display: flex; align-items: center; gap: 26px; background: rgba(250,250,250,.96); border-radius: 34px;
+  padding: 26px 34px; box-shadow: 0 18px 50px rgba(0,0,0,.5); direction: rtl; }
+#notif .n-txt, #notif .n-t1, #notif .n-t2 { display: block; }
+#notif .n-ico { display: block; width: 96px; height: 96px; border-radius: 22px; background: #111; flex: none; overflow: hidden; }
+#notif .n-ico img { display: block; width: 96px; height: 96px; }
+#notif .n-t1 { font-family: "Alexandria"; font-weight: 800; font-size: 34px; color: #111; }
+#notif .n-t2 { font-family: "Tajawal"; font-weight: 800; font-size: 38px; color: #333; margin-top: 4px; }
+#flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 60; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="51.94" data-width="1080" data-height="1920">
+  <div class="kb" id="kb-s01" style="z-index:1"><video id="s01" class="clip" src="assets/footage/s01.mp4" data-start="0.0" data-duration="1.9" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s02" style="z-index:2"><video id="s02" class="clip" src="assets/footage/s02.mp4" data-start="1.9" data-duration="1.93" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s03" style="z-index:3"><video id="s03" class="clip" src="assets/footage/s03.mp4" data-start="3.83" data-duration="2.57" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s04" style="z-index:4"><video id="s04" class="clip" src="assets/footage/s04.mp4" data-start="6.4" data-duration="3.24" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s05" style="z-index:5"><video id="s05" class="clip" src="assets/footage/s05.mp4" data-start="9.64" data-duration="1.82" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s06" style="z-index:6"><video id="s06" class="clip" src="assets/footage/s06.mp4" data-start="11.46" data-duration="2.26" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s07" style="z-index:7"><video id="s07" class="clip" src="assets/footage/s07.mp4" data-start="13.72" data-duration="2.21" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s08" style="z-index:8"><video id="s08" class="clip" src="assets/footage/s08.mp4" data-start="15.93" data-duration="2.42" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s09" style="z-index:9"><video id="s09" class="clip" src="assets/footage/s09.mp4" data-start="18.35" data-duration="2.47" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s10" style="z-index:10"><video id="s10" class="clip" src="assets/footage/s10.mp4" data-start="20.82" data-duration="3.0" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s11" style="z-index:11"><video id="s11" class="clip" src="assets/footage/s11.mp4" data-start="23.82" data-duration="1.82" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s12" style="z-index:12"><video id="s12" class="clip" src="assets/footage/s12.mp4" data-start="25.64" data-duration="2.49" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s13" style="z-index:13"><video id="s13" class="clip" src="assets/footage/s13.mp4" data-start="28.13" data-duration="2.1" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s14" style="z-index:14"><video id="s14" class="clip" src="assets/footage/s14.mp4" data-start="30.23" data-duration="2.36" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s15" style="z-index:15"><video id="s15" class="clip" src="assets/footage/s15.mp4" data-start="32.59" data-duration="1.77" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s16" style="z-index:16"><video id="s16" class="clip" src="assets/footage/s16.mp4" data-start="34.36" data-duration="1.72" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s17" style="z-index:17"><video id="s17" class="clip" src="assets/footage/s17.mp4" data-start="36.08" data-duration="2.26" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s18" style="z-index:18"><video id="s18" class="clip" src="assets/footage/s18.mp4" data-start="38.34" data-duration="1.56" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s19" style="z-index:19"><video id="s19" class="clip" src="assets/footage/s19.mp4" data-start="39.9" data-duration="1.05" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s20" style="z-index:20"><video id="s20" class="clip" src="assets/footage/s20.mp4" data-start="40.95" data-duration="1.06" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s21" style="z-index:21"><video id="s21" class="clip" src="assets/footage/s21.mp4" data-start="42.01" data-duration="1.89" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s22" style="z-index:22"><video id="s22" class="clip" src="assets/footage/s22.mp4" data-start="43.9" data-duration="1.9" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s23" style="z-index:23"><video id="s23" class="clip" src="assets/footage/s23.mp4" data-start="45.8" data-duration="1.93" data-track-index="0" muted playsinline></video></div>
+  <div class="kb" id="kb-s24" style="z-index:24"><video id="s24" class="clip" src="assets/footage/s24.mp4" data-start="47.73" data-duration="4.21" data-track-index="0" muted playsinline></video></div>
+  <div id="flash"></div>
+  <div id="shade-top"></div>
+  <div id="shade-bottom"></div>
+  <img id="logo" class="clip" src="assets/logo/dr3lach-watermark.png" data-start="0" data-duration="51.94" data-track-index="1" alt="" />
+  <div id="title" class="clip" data-start="0" data-duration="3" data-track-index="2"><span class="t-in" id="title-in">الداخلية كتحيد <span class="red">الطابع</span> للمقدمين</span></div>
+  <div id="lt" class="clip" data-start="7.28" data-duration="3.4" data-track-index="2"><span class="lt-bar" id="lt-bar"><span class="lt-txt" id="lt-txt">حسب هسبريس</span></span></div>
+  <div id="lbl-casa" class="region clip" data-start="16.1" data-duration="2.35" data-track-index="3"><span class="r-in" id="lbl-casa-in"><span class="r-dot"></span><span class="r-txt">الدار البيضاء - سطات</span></span></div>
+  <div id="lbl-marr" class="region clip" data-start="24.08" data-duration="2.2" data-track-index="3"><span class="r-in" id="lbl-marr-in"><span class="r-dot"></span><span class="r-txt">مراكش - آسفي</span></span></div>
+  <div id="bw-azl" class="bigword clip" data-start="33.7" data-duration="1.45" data-track-index="2"><span class="bw-in" id="bw-azl-in">العزل</span></div>
+  <div id="bw-adala" class="bigword clip" data-start="36.88" data-duration="1.45" data-track-index="2"><span class="bw-in" id="bw-adala-in">العدالة</span></div>
+  <div id="cta" class="clip" data-start="48.62" data-duration="3.32" data-track-index="2">
+    <span class="cta-row" id="cta-row">
+      <span class="btn" id="cta-btn">أبوني</span>
+      <svg class="bell" id="cta-bell" viewBox="0 0 100 100"><path d="M50 8c-4 0-7 3-7 7v3c-13 3-22 15-22 29v18l-8 10v4h74v-4l-8-10V47c0-14-9-26-22-29v-3c0-4-3-7-7-7z" fill="#F5B700" stroke="#111" stroke-width="5" stroke-linejoin="round"/><path d="M38 83c1 7 6 11 12 11s11-4 12-11" fill="#F5B700" stroke="#111" stroke-width="5"/></svg>
+    </span>
+  </div>
+  <div id="notif" class="clip" data-start="49.67" data-duration="2.27" data-track-index="3">
+    <span class="n-in" id="notif-in"><span class="n-ico"><img src="assets/logo/dr3lach-watermark.png" alt="" /></span>
+      <span class="n-txt"><span class="n-t1">دكتور علاش · دابا</span><span class="n-t2">جديد: شكون غادي يعوض المقدمين؟</span></span></span>
+  </div>
+  <div id="captions" data-track-kind="captions">
+    <div class="cap clip" id="cap0" data-start="0.202" data-duration="1.078" data-track-index="4"><span class="c-in" id="cap0-in"><span class="w" id="c0w0">واش</span> <span class="w" id="c0w1">عمرك</span> <span class="w" id="c0w2">طلب</span> <span class="w" id="c0w3">منك</span> <span class="w" id="c0w4">شي</span></span></div>
+    <div class="cap clip" id="cap1" data-start="1.28" data-duration="1.119" data-track-index="4"><span class="c-in" id="cap1-in"><span class="w" id="c1w0">مقدم</span> <span class="w" id="c1w1">الفلوس</span> <span class="w" id="c1w2">باش</span> <span class="w" id="c1w3">يخرج</span></span></div>
+    <div class="cap clip" id="cap2" data-start="2.399" data-duration="1.886" data-track-index="4"><span class="c-in" id="cap2-in"><span class="w" id="c2w0">ليك</span> <span class="w kw" id="c2w1">شهادة</span> <span class="w kw" id="c2w2">السكنى</span> <span class="w" id="c2w3">بالزربة؟</span></span></div>
+    <div class="cap clip" id="cap3" data-start="4.45" data-duration="2.396" data-track-index="4"><span class="c-in" id="cap3-in"><span class="w" id="c3w0">إلا</span> <span class="w" id="c3w1">آه،</span> <span class="w" id="c3w2">هاد</span> <span class="w" id="c3w3">الخبر</span> <span class="w" id="c3w4">كيعنيك.</span></span></div>
+    <div class="cap clip" id="cap4" data-start="6.846" data-duration="1.511" data-track-index="4"><span class="c-in" id="cap4-in"><span class="w" id="c4w0">اليوم،</span> <span class="w" id="c4w1">هسبريس</span> <span class="w" id="c4w2">نشرات</span></span></div>
+    <div class="cap clip" id="cap5" data-start="8.357" data-duration="1.219" data-track-index="4"><span class="c-in" id="cap5-in"><span class="w" id="c5w0">نقلا</span> <span class="w" id="c5w1">على</span> <span class="w" id="c5w2">مصادر،</span></span></div>
+    <div class="cap clip" id="cap6" data-start="9.576" data-duration="1.82" data-track-index="4"><span class="c-in" id="cap6-in"><span class="w" id="c6w0">بلي</span> <span class="w" id="c6w1">الداخلية</span> <span class="w" id="c6w2">بدات</span> <span class="w" id="c6w3">كتحيد</span></span></div>
+    <div class="cap clip" id="cap7" data-start="11.396" data-duration="2.26" data-track-index="4"><span class="c-in" id="cap7-in"><span class="w kw" id="c7w0">الطابع</span> <span class="w" id="c7w1">لبعض</span> <span class="w kw" id="c7w2">المقدمين</span> <span class="w kw" id="c7w3">والشيوخ،</span></span></div>
+    <div class="cap clip" id="cap8" data-start="13.656" data-duration="2.212" data-track-index="4"><span class="c-in" id="cap8-in"><span class="w" id="c8w0">وكتوقفهم</span> <span class="w" id="c8w1">مؤقتا</span> <span class="w" id="c8w2">على</span> <span class="w" id="c8w3">الخدمة.</span></span></div>
+    <div class="cap clip" id="cap9" data-start="15.868" data-duration="2.42" data-track-index="4"><span class="c-in" id="cap9-in"><span class="w" id="c9w0">ف</span> <span class="w" id="c9w1">جهة</span> <span class="w" id="c9w2">الدار</span> <span class="w" id="c9w3">البيضاء</span> <span class="w" id="c9w4">سطات،</span></span></div>
+    <div class="cap clip" id="cap10" data-start="18.288" data-duration="1.163" data-track-index="4"><span class="c-in" id="cap10-in"><span class="w" id="c10w0">كاين</span> <span class="w" id="c10w1">اللي</span> <span class="w" id="c10w2">كيطلب</span> <span class="w" id="c10w3">الفلوس</span></span></div>
+    <div class="cap clip" id="cap11" data-start="19.451" data-duration="1.628" data-track-index="4"><span class="c-in" id="cap11-in"><span class="w" id="c11w0">باش</span> <span class="w" id="c11w1">يخرج</span> <span class="w" id="c11w2">الوثيقة</span> <span class="w" id="c11w3">بالزربة،</span></span></div>
+    <div class="cap clip" id="cap12" data-start="21.079" data-duration="1.215" data-track-index="4"><span class="c-in" id="cap12-in"><span class="w" id="c12w0">وكاين</span> <span class="w" id="c12w1">اللي</span> <span class="w" id="c12w2">كيسجل</span> <span class="w" id="c12w3">ناس</span> <span class="w" id="c12w4">ف</span></span></div>
+    <div class="cap clip" id="cap13" data-start="22.294" data-duration="1.669" data-track-index="4"><span class="c-in" id="cap13-in"><span class="w" id="c13w0">عناوين</span> <span class="w" id="c13w1">ما</span> <span class="w" id="c13w2">ساكنينش</span> <span class="w" id="c13w3">فيها</span> <span class="w" id="c13w4">أصلا.</span></span></div>
+    <div class="cap clip" id="cap14" data-start="23.963" data-duration="1.615" data-track-index="4"><span class="c-in" id="cap14-in"><span class="w" id="c14w0">وف</span> <span class="w" id="c14w1">مراكش</span> <span class="w" id="c14w2">آسفي،</span></span></div>
+    <div class="cap clip" id="cap15" data-start="25.578" data-duration="1.083" data-track-index="4"><span class="c-in" id="cap15-in"><span class="w" id="c15w0">كاين</span> <span class="w" id="c15w1">اللي</span> <span class="w" id="c15w2">كيغمض</span> <span class="w" id="c15w3">عينيه</span></span></div>
+    <div class="cap clip" id="cap16" data-start="26.661" data-duration="1.407" data-track-index="4"><span class="c-in" id="cap16-in"><span class="w" id="c16w0">على</span> <span class="w" id="c16w1">البني</span> <span class="w" id="c16w2">بلا</span> <span class="w" id="c16w3">رخصة.</span></span></div>
+    <div class="cap clip" id="cap17" data-start="28.068" data-duration="2.104" data-track-index="4"><span class="c-in" id="cap17-in"><span class="w" id="c17w0">ولكن</span> <span class="w" id="c17w1">تسنى،</span> <span class="w" id="c17w2">باقي</span> <span class="w" id="c17w3">ما</span> <span class="w" id="c17w4">ساليناش.</span></span></div>
+    <div class="cap clip" id="cap18" data-start="30.172" data-duration="2.361" data-track-index="4"><span class="c-in" id="cap18-in"><span class="w" id="c18w0">هادو</span> <span class="w" id="c18w1">ممكن</span> <span class="w" id="c18w2">يمشيو</span> <span class="w kw" id="c18w3">للمجلس</span> <span class="w kw" id="c18w4">التأديبي،</span></span></div>
+    <div class="cap clip" id="cap19" data-start="32.533" data-duration="1.769" data-track-index="4"><span class="c-in" id="cap19-in"><span class="w" id="c19w0">والعقوبة</span> <span class="w" id="c19w1">توصل</span> <span class="w" id="c19w2">حتى</span> <span class="w kw" id="c19w3">للعزل.</span></span></div>
+    <div class="cap clip" id="cap20" data-start="34.302" data-duration="1.72" data-track-index="4"><span class="c-in" id="cap20-in"><span class="w" id="c20w0">واللي</span> <span class="w" id="c20w1">بانت</span> <span class="w" id="c20w2">عندو</span> <span class="w" id="c20w3">جريمة،</span></span></div>
+    <div class="cap clip" id="cap21" data-start="36.022" data-duration="1.749" data-track-index="4"><span class="c-in" id="cap21-in"><span class="w" id="c21w0">الملف</span> <span class="w" id="c21w1">ديالو</span> <span class="w" id="c21w2">يمشي</span> <span class="w kw" id="c21w3">للعدالة.</span></span></div>
+    <div class="cap clip" id="cap22" data-start="38.285" data-duration="1.552" data-track-index="4"><span class="c-in" id="cap22-in"><span class="w" id="c22w0">وماشي</span> <span class="w" id="c22w1">كاع</span> <span class="w kw" id="c22w2">المقدمين</span> <span class="w" id="c22w3">بحال</span> <span class="w" id="c22w4">بحال،</span></span></div>
+    <div class="cap clip" id="cap23" data-start="39.837" data-duration="2.108" data-track-index="4"><span class="c-in" id="cap23-in"><span class="w" id="c23w0">بزاف</span> <span class="w" id="c23w1">فيهم</span> <span class="w" id="c23w2">كيخدمو</span> <span class="w" id="c23w3">بالمعقول.</span></span></div>
+    <div class="cap clip" id="cap24" data-start="41.945" data-duration="1.742" data-track-index="4"><span class="c-in" id="cap24-in"><span class="w" id="c24w0">ولكن</span> <span class="w" id="c24w1">السؤال</span> <span class="w" id="c24w2">اللي</span> <span class="w" id="c24w3">كيهمك</span> <span class="w" id="c24w4">نتا:</span></span></div>
+    <div class="cap clip" id="cap25" data-start="43.687" data-duration="1.082" data-track-index="4"><span class="c-in" id="cap25-in"><span class="w" id="c25w0">شكون</span> <span class="w" id="c25w1">غادي</span> <span class="w" id="c25w2">يسني</span> <span class="w" id="c25w3">ليك</span></span></div>
+    <div class="cap clip" id="cap26" data-start="44.769" data-duration="1.192" data-track-index="4"><span class="c-in" id="cap26-in"><span class="w kw" id="c26w0">شهادة</span> <span class="w kw" id="c26w1">السكنى</span> <span class="w" id="c26w2">ف</span> <span class="w" id="c26w3">بلاصة</span></span></div>
+    <div class="cap clip" id="cap27" data-start="45.961" data-duration="1.526" data-track-index="4"><span class="c-in" id="cap27-in"><span class="w" id="c27w0">هادوك</span> <span class="w" id="c27w1">اللي</span> <span class="w" id="c27w2">توقفو؟</span></span></div>
+    <div class="cap clip" id="cap28" data-start="47.666" data-duration="0.99" data-track-index="4"><span class="c-in" id="cap28-in"><span class="w" id="c28w0">وحتى</span> <span class="w" id="c28w1">لداك</span> <span class="w" id="c28w2">الوقت،</span></span></div>
+    <div class="cap clip" id="cap29" data-start="48.656" data-duration="1.407" data-track-index="4"><span class="c-in" id="cap29-in"><span class="w" id="c29w0">دير</span> <span class="w" id="c29w1">ليا</span> <span class="w" id="c29w2">أبوني</span> <span class="w" id="c29w3">باش</span> <span class="w" id="c29w4">يوصلك</span></span></div>
+    <div class="cap clip" id="cap30" data-start="50.063" data-duration="1.877" data-track-index="4"><span class="c-in" id="cap30-in"><span class="w" id="c30w0">أي</span> <span class="w" id="c30w1">جديد</span> <span class="w" id="c30w2">نتا</span> <span class="w" id="c30w3">اللول.</span></span></div>
+  </div>
+  <audio id="mix" class="clip" src="assets/audio/final_mix.wav" data-start="0" data-duration="51.94" data-track-index="5" data-volume="1"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#kb-s01", { scale: 1.0 }, { scale: 1.09, duration: 1.9, ease: "sine.inOut" }, 0.0);
+tl.fromTo("#kb-s02", { scale: 1.09 }, { scale: 1.0, duration: 1.93, ease: "sine.inOut" }, 1.9);
+tl.fromTo("#kb-s03", { scale: 1.0 }, { scale: 1.09, duration: 2.57, ease: "sine.inOut" }, 3.83);
+tl.fromTo("#kb-s04", { scale: 1.09 }, { scale: 1.0, duration: 3.24, ease: "sine.inOut" }, 6.4);
+tl.fromTo("#kb-s05", { scale: 1.0 }, { scale: 1.09, duration: 1.82, ease: "sine.inOut" }, 9.64);
+tl.fromTo("#kb-s06", { scale: 1.09 }, { scale: 1.0, duration: 2.26, ease: "sine.inOut" }, 11.46);
+tl.fromTo("#kb-s07", { scale: 1.0 }, { scale: 1.09, duration: 2.21, ease: "sine.inOut" }, 13.72);
+tl.fromTo("#kb-s08", { scale: 1.09 }, { scale: 1.0, duration: 2.42, ease: "sine.inOut" }, 15.93);
+tl.fromTo("#kb-s09", { scale: 1.0 }, { scale: 1.09, duration: 2.47, ease: "sine.inOut" }, 18.35);
+tl.fromTo("#kb-s10", { scale: 1.09 }, { scale: 1.0, duration: 3.0, ease: "sine.inOut" }, 20.82);
+tl.fromTo("#kb-s11", { scale: 1.0 }, { scale: 1.09, duration: 1.82, ease: "sine.inOut" }, 23.82);
+tl.fromTo("#kb-s12", { scale: 1.09 }, { scale: 1.0, duration: 2.49, ease: "sine.inOut" }, 25.64);
+tl.fromTo("#kb-s13", { scale: 1.0 }, { scale: 1.09, duration: 2.1, ease: "sine.inOut" }, 28.13);
+tl.fromTo("#kb-s14", { scale: 1.09 }, { scale: 1.0, duration: 2.36, ease: "sine.inOut" }, 30.23);
+tl.fromTo("#kb-s15", { scale: 1.0 }, { scale: 1.09, duration: 1.77, ease: "sine.inOut" }, 32.59);
+tl.fromTo("#kb-s16", { scale: 1.09 }, { scale: 1.0, duration: 1.72, ease: "sine.inOut" }, 34.36);
+tl.fromTo("#kb-s17", { scale: 1.0 }, { scale: 1.09, duration: 2.26, ease: "sine.inOut" }, 36.08);
+tl.fromTo("#kb-s18", { scale: 1.09 }, { scale: 1.0, duration: 1.56, ease: "sine.inOut" }, 38.34);
+tl.fromTo("#kb-s19", { scale: 1.0 }, { scale: 1.09, duration: 1.05, ease: "sine.inOut" }, 39.9);
+tl.fromTo("#kb-s20", { scale: 1.09 }, { scale: 1.0, duration: 1.06, ease: "sine.inOut" }, 40.95);
+tl.fromTo("#kb-s21", { scale: 1.0 }, { scale: 1.09, duration: 1.89, ease: "sine.inOut" }, 42.01);
+tl.fromTo("#kb-s22", { scale: 1.09 }, { scale: 1.0, duration: 1.9, ease: "sine.inOut" }, 43.9);
+tl.fromTo("#kb-s23", { scale: 1.0 }, { scale: 1.09, duration: 1.93, ease: "sine.inOut" }, 45.8);
+tl.fromTo("#kb-s24", { scale: 1.09 }, { scale: 1.0, duration: 4.21, ease: "sine.inOut" }, 47.73);
+tl.fromTo("#s04", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 6.4);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out" }, 6.4);
+tl.fromTo("#s08", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 15.93);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 15.93);
+tl.fromTo("#s11", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 23.82);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 23.82);
+tl.fromTo("#s13", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 28.13);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 28.13);
+tl.fromTo("#s18", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 38.34);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 38.34);
+tl.fromTo("#s21", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 42.01);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 42.01);
+tl.fromTo("#s24", { x: 260 }, { x: 0, duration: 0.28, ease: "expo.out" }, 47.73);
+tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.16, ease: "power2.out", immediateRender: false }, 47.73);
+tl.fromTo("#title-in", { scale: 1.08 }, { scale: 1, duration: 0.7, ease: "expo.out" }, 0);
+tl.to("#title-in", { opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in" }, 2.72);
+tl.fromTo("#lt-bar", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "expo.out" }, 7.28);
+tl.fromTo("#lt-txt", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 7.46);
+tl.to("#lt-bar", { opacity: 0, x: 60, duration: 0.2, ease: "power2.in" }, 10.43);
+tl.fromTo("#lbl-casa-in", { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 16.1);
+tl.to("#lbl-casa-in", { opacity: 0, duration: 0.18 }, 18.25);
+tl.fromTo("#lbl-marr-in", { opacity: 0, x: 80 }, { opacity: 1, x: 0, duration: 0.35, ease: "expo.out" }, 24.08);
+tl.to("#lbl-marr-in", { opacity: 0, duration: 0.18 }, 26.08);
+tl.fromTo("#bw-azl-in", { scale: 2.4, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: -7, duration: 0.14, ease: "power4.in" }, 33.7);
+tl.fromTo("#bw-azl-in", { scale: 1 }, { scale: 1.05, duration: 0.08, yoyo: true, repeat: 1, ease: "power1.out", immediateRender: false }, 33.84);
+tl.fromTo("#kb-s15", { x: -14, y: 10 }, { x: 0, y: 0, duration: 0.3, ease: "elastic.out(1, 0.35)" }, 33.84);
+tl.to("#bw-azl-in", { opacity: 0, scale: 0.94, duration: 0.2, ease: "power2.in" }, 34.900000000000006);
+tl.fromTo("#bw-adala-in", { scale: 2.4, opacity: 0, rotation: -14 }, { scale: 1, opacity: 1, rotation: -7, duration: 0.14, ease: "power4.in" }, 36.88);
+tl.fromTo("#bw-adala-in", { scale: 1 }, { scale: 1.05, duration: 0.08, yoyo: true, repeat: 1, ease: "power1.out", immediateRender: false }, 37.02);
+tl.fromTo("#kb-s17", { x: -14, y: 10 }, { x: 0, y: 0, duration: 0.3, ease: "elastic.out(1, 0.35)" }, 37.02);
+tl.to("#bw-adala-in", { opacity: 0, scale: 0.94, duration: 0.2, ease: "power2.in" }, 38.080000000000005);
+tl.fromTo("#cap0-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 0.202);
+tl.fromTo("#cap1-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 1.28);
+tl.fromTo("#cap2-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 2.399);
+tl.fromTo("#c2w1", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 2.645);
+tl.fromTo("#c2w2", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 2.963);
+tl.fromTo("#cap3-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 4.45);
+tl.fromTo("#cap4-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 6.846);
+tl.fromTo("#cap5-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 8.357);
+tl.fromTo("#cap6-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 9.576);
+tl.fromTo("#cap7-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 11.396);
+tl.fromTo("#c7w0", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 11.426);
+tl.fromTo("#c7w2", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 12.336);
+tl.fromTo("#c7w3", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 13.011);
+tl.fromTo("#cap8-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 13.656);
+tl.fromTo("#cap9-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 15.868);
+tl.fromTo("#cap10-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 18.288);
+tl.fromTo("#cap11-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 19.451);
+tl.fromTo("#cap12-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 21.079);
+tl.fromTo("#cap13-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 22.294);
+tl.fromTo("#cap14-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 23.963);
+tl.fromTo("#cap15-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 25.578);
+tl.fromTo("#cap16-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 26.661);
+tl.fromTo("#cap17-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 28.068);
+tl.fromTo("#cap18-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 30.172);
+tl.fromTo("#c18w3", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 31.245);
+tl.fromTo("#c18w4", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 31.697);
+tl.fromTo("#cap19-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 32.533);
+tl.fromTo("#c19w3", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 33.715);
+tl.fromTo("#cap20-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 34.302);
+tl.fromTo("#cap21-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 36.022);
+tl.fromTo("#c21w3", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 36.897);
+tl.fromTo("#cap22-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 38.285);
+tl.fromTo("#c22w2", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 38.746);
+tl.fromTo("#cap23-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 39.837);
+tl.fromTo("#cap24-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 41.945);
+tl.fromTo("#cap25-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 43.687);
+tl.fromTo("#cap26-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 44.769);
+tl.fromTo("#c26w0", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 44.799);
+tl.fromTo("#c26w1", { scale: 1 }, { scale: 1.12, duration: 0.13, yoyo: true, repeat: 1, ease: "power2.out" }, 45.138);
+tl.fromTo("#cap27-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 45.961);
+tl.fromTo("#cap28-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 47.666);
+tl.fromTo("#cap29-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 48.656);
+tl.fromTo("#cap30-in", { opacity: 0, scale: 0.92, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.14, ease: "back.out(2)" }, 50.063);
+tl.fromTo("#cta-row", { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.38, ease: "back.out(2.2)" }, 48.62);
+tl.fromTo("#cta-btn", { scale: 1 }, { scale: 0.9, duration: 0.09, yoyo: true, repeat: 1, ease: "power2.out" }, 49.19);
+tl.to("#cta-btn", { backgroundColor: "#3a3a3a", boxShadow: "0 12px 0 #1d1d1d, 0 24px 50px rgba(0,0,0,.55)", duration: 0.12 }, 49.29);
+tl.fromTo("#cta-bell", { rotation: 0 }, { keyframes: { rotation: [0, 22, -20, 16, -12, 8, -4, 0] }, duration: 0.9, ease: "none" }, 49.72);
+tl.fromTo("#notif-in", { y: -260, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "expo.out" }, 49.67);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
