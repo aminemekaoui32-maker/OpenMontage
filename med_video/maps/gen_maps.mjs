@@ -36,8 +36,8 @@ const label = (lon, lat, txt, size = 46, fill = "#fff", weight = 700) => {
   return `<text x="${x}" y="${y}" font-family="Cairo" font-weight="${weight}" font-size="${size}" fill="${fill}" text-anchor="middle"
     stroke="#000" stroke-width="9" paint-order="stroke" direction="rtl">${txt}</text>`;
 };
-const tag = (txt) => `<g><rect x="${W / 2 - 330}" y="300" width="660" height="110" rx="55" fill="#000" opacity=".55"/>
-  <text x="${W / 2}" y="375" font-family="Cairo" font-weight="900" font-size="60" fill="#F5B700" text-anchor="middle" direction="rtl">${txt}</text></g>`;
+const tag = (txt) => `<g><rect x="${W / 2 - 330}" y="470" width="660" height="110" rx="55" fill="#000" opacity=".55"/>
+  <text x="${W / 2}" y="545" font-family="Cairo" font-weight="900" font-size="60" fill="#F5B700" text-anchor="middle" direction="rtl">${txt}</text></g>`;
 
 const SALT = `<pattern id="salt" width="60" height="60" patternUnits="userSpaceOnUse">
   <rect width="60" height="60" fill="#efe9de"/><path d="M0 18 L22 24 L34 8 M22 24 L28 52 L60 44 M34 8 L60 14" stroke="#c9bfae" stroke-width="2.5" fill="none"/></pattern>`;
@@ -58,13 +58,21 @@ function svg(body, med) {
 </svg>`;
 }
 
+const STORY_MAP = {
+    over: `<path d="${RIF}" stroke="#1f6fa3" stroke-width="30" fill="none" stroke-linecap="round"/>
+           <path d="${BETIC}" stroke="#1f6fa3" stroke-width="26" fill="none" stroke-linecap="round"/>
+           <path d="${GIB_BRIDGE}" fill="#cdb98f"/>`,
+    labels: label(-3.6, 34.0, "ممر الريف", 42, "#F5B700") + label(8.5, 41.2, "البحر الأبيض المتوسط", 50),
+};
 const maps = {
+  // same map without the top tag: used for the zoom onto the Rif corridor (the tag would be cropped)
+  story_maprif: svg(STORY_MAP, "#1f6fa3"),
   story_map: svg({
     over: `<path d="${RIF}" stroke="#1f6fa3" stroke-width="30" fill="none" stroke-linecap="round"/>
            <path d="${BETIC}" stroke="#1f6fa3" stroke-width="26" fill="none" stroke-linecap="round"/>
            <path d="${GIB_BRIDGE}" fill="#cdb98f"/>`,
     labels: label(-3.6, 34.0, "ممر الريف", 42, "#F5B700") + label(8.5, 41.2, "البحر الأبيض المتوسط", 50),
-    tag: "قبل 6 ملايين عام",
+    tag: "قبل 6 مليون سنة",
   }, "#1f6fa3"),
   story_canal: svg({
     over: `<path d="${RIF}" stroke="#8a7a58" stroke-width="30" fill="none" stroke-linecap="round" stroke-dasharray="2 46"/>
@@ -84,7 +92,7 @@ const maps = {
     under: lakes,
     over: arrow,
     labels: label(-5.4, 37.35, "جبل طارق", 50, "#F5B700", 900) + label(9.5, 37.0, "الماء رجع!", 56, "#fff", 900),
-    tag: "قبل 5.3 ملايين عام",
+    tag: "قبل 5.3 مليون سنة",
   }, "url(#salt)"),
 };
 fs.mkdirSync(out, { recursive: true });
