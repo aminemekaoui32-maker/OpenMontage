@@ -265,5 +265,16 @@
   "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
   "focus_x": 0.5,
   "title": "Atlantic floods in through Gibraltar"
+ },
+ {
+  "shot": "story_maprif",
+  "file": "assets/footage/story_maprif.jpg",
+  "source": "Original map drawn for this video (med_video/maps/gen_maps.mjs)",
+  "url": "https://www.naturalearthdata.com/ (land data via the world-atlas npm package)",
+  "author": "Natural Earth (data); map design for this video",
+  "license": "Public domain (Natural Earth data)",
+  "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+  "focus_x": 0.5,
+  "title": "6 million years ago: Rif & Betic corridors"
  }
 ]

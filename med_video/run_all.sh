@@ -8,7 +8,8 @@ MODE=${1:-voice}
 # assets (cached after the first run)
 [ -f assets/footage/story_map.jpg ] || med_video/maps/build_maps.sh
 [ -f assets/footage/hook_salt.mp4 ] || $PY med_video/fetch_footage.py "${TMPDIR:-/tmp}/med_raw"
-[ -f assets/music/music.mp3 ] || { $PY med_video/fetch_audio.py; cp assets/music/cand2.mp3 assets/music/music.mp3; }
+[ -f assets/sfx/wind.mp3 ] || $PY med_video/fetch_audio.py          # SFX (music candidates are fetched but no longer used)
+[ -f assets/sfx/synth/pop.wav ] || $PY med_video/sfx_synth.py       # synthesised sound-design one-shots
 if [ "$MODE" = voice ]; then
   $PY med_video/tts_arabyvoice.py ${SCRIPT:-med_video/script_v2.txt} output/voice_raw.wav           # stage 1
   NF=$(ffmpeg -hide_banner -nostats -i output/voice_raw.wav -af astats=measure_overall=Noise_floor:measure_perchannel=0 -f null - 2>&1 | grep -oE "Noise floor dB: -?[0-9.inf]+" | awk '{print $4}')

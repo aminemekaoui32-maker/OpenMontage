@@ -15,7 +15,7 @@ SHOTS = [  # anchored on the chunks of script v2 (output/timeline.json)
     ("hook_walk", 0, 0.5, "out"), ("hook_salt", 1, 0.0, "in"), ("hook_space", 2, 0, "out"),
     ("climax_gibaerial", 3, 0.0, "in"), ("story_crust", 4, 0.0, "left"),
     ("story_map", 5, 0, "in"), ("climax_gibiss", 6, 0, "out"), ("climax_waves", 7, 0.0, "in"),
-    ("story_map", 8, 0, "rif"), ("story_rif", 10, 0.0, "in"), ("story_canal", 11, 0, "in"),
+    ("story_maprif", 8, 0, "rif"), ("story_rif", 10, 0.0, "in"), ("story_canal", 11, 0, "in"),
     ("story_sun", 12, 0.0, "in"), ("story_cracked", 13, 0.0, "out"), ("story_seabed", 14, 0.0, "left"),
     ("story_drymap", 15, 0, "in"),
     ("hook2_storm", 16, 0.0, "in"), ("hook2_wave", 17, 0.0, "in"),
@@ -146,10 +146,11 @@ def captions_scene(tl, D):
             cls = "w hl" if w.get("hl") else "w"
             txt = html.escape(w["text"])
             if "counter" in w:
-                spans.append(f'<span class="{cls} num" id="n{i}_{j}" data-to="{w["counter"]}">{txt}</span>')
+                tc = round(max(s, w["start"] - 0.05), 3)   # count up as the number is spoken (shows 0 until then)
+                spans.append(f'<span class="{cls} num" id="n{i}_{j}" data-to="{w["counter"]}">0</span>')
                 js.append(f'(function(){{const el=document.getElementById("n{i}_{j}");const o={{v:0}};'
-                          f'tl.fromTo(o,{{v:0}},{{v:{w["counter"]},duration:0.6,ease:"power2.out",onUpdate:function(){{el.textContent=Math.round(o.v);}}}},{s});'
-                          f'tl.fromTo(el,{{scale:1.6}},{{scale:1,duration:0.45,ease:"back.out(2)"}},{s});}})();')
+                          f'tl.fromTo(o,{{v:0}},{{v:{w["counter"]},duration:0.6,ease:"power2.out",onUpdate:function(){{el.textContent=Math.round(o.v);}}}},{tc});'
+                          f'tl.set(el,{{scale:1}},{s});tl.fromTo(el,{{scale:1.6}},{{scale:1,duration:0.45,ease:"back.out(2)",immediateRender:false}},{tc});}})();')
             elif w.get("hl"):
                 spans.append(f'<span class="{cls}" id="h{i}_{j}">{txt}</span>')
                 tw = round(max(s, w["start"] - 0.05), 3)   # full size in white until spoken, then pops to yellow (no layout gap)

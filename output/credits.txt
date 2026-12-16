@@ -118,6 +118,11 @@ VIDEO & IMAGES
   Author: Natural Earth (data); map design for this video
   License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
 
+[story_maprif] Original map drawn for this video (med_video/maps/gen_maps.mjs)
+  URL: https://www.naturalearthdata.com/ (land data via the world-atlas npm package)
+  Author: Natural Earth (data); map design for this video
+  License: Public domain (Natural Earth data) (https://www.naturalearthdata.com/about/terms-of-use/)
+
 [story_rif] Pixabay
   URL: https://pixabay.com/videos/id-149735/
   Author: AnitaLB
@@ -135,54 +140,54 @@ VIDEO & IMAGES
 
 MUSIC & SOUND EFFECTS (Openverse)
 ------------------------------------------------------------
-[music candidate (not used)] assets/music/cand3.mp3
+[music candidate (not used: final mix has no background music)] assets/music/cand3.mp3
   Title: Epic Trailer Background Music
   Author: Migfus20 (freesound)
   URL: https://freesound.org/people/Migfus20/sounds/560454
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Attribution: "Epic Trailer Background Music" by Migfus20, licensed under CC BY 4.0 — https://freesound.org/people/Migfus20/sounds/560454
 
-[SFX] assets/sfx/whoosh.mp3
+[SFX (used)] assets/sfx/whoosh.mp3
   Title: Swosh swoosh whoosh air sound, free, high quality
   Author: qubodup (freesound)
   URL: https://freesound.org/people/qubodup/sounds/60026
   License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
-[SFX] assets/sfx/impact.mp3
+[SFX (used)] assets/sfx/impact.mp3
   Title: Deep Cinematic Impact
   Author: MeijstroAudio (freesound)
   URL: https://freesound.org/people/MeijstroAudio/sounds/377303
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Attribution: "Deep Cinematic Impact" by MeijstroAudio, licensed under CC BY 4.0 — https://freesound.org/people/MeijstroAudio/sounds/377303
 
-[SFX] assets/sfx/riser.mp3
+[SFX (used)] assets/sfx/riser.mp3
   Title: Risers - Horror Whooshes Tension Builder 1.mp3
   Author: original_sound (freesound)
   URL: https://freesound.org/people/original_sound/sounds/494981
   License: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
   Attribution: "Risers - Horror Whooshes Tension Builder 1.mp3" by original_sound, licensed under CC BY 3.0 — https://freesound.org/people/original_sound/sounds/494981
 
-[SFX] assets/sfx/wind.mp3
+[SFX (used)] assets/sfx/wind.mp3
   Title: desertwind1FINAL.wav
   Author: slugzilla (freesound)
   URL: https://freesound.org/people/slugzilla/sounds/112296
   License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
-[music candidate (not used)] assets/music/cand1.mp3
+[music candidate (not used: final mix has no background music)] assets/music/cand1.mp3
   Title: Emotional Dramatic Theme
   Author: tyops (freesound)
   URL: https://freesound.org/people/tyops/sounds/436060
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Attribution: "Emotional Dramatic Theme" by tyops, licensed under CC BY 4.0 — https://freesound.org/people/tyops/sounds/436060
 
-[MUSIC (used)] assets/music/cand2.mp3
+[music candidate (not used: final mix has no background music)] assets/music/cand2.mp3
   Title: Dramatic Increasing
   Author: tyops (freesound)
   URL: https://freesound.org/people/tyops/sounds/415123
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Attribution: "Dramatic Increasing" by tyops, licensed under CC BY 4.0 — https://freesound.org/people/tyops/sounds/415123
 
-[SFX] assets/sfx/water_rush.mp3
+[SFX (used)] assets/sfx/water_rush.mp3
   Title: NIAGARA WATERS ROARING.mp3
   Author: KevinT1001 (freesound)
   URL: https://freesound.org/people/KevinT1001/sounds/379905
@@ -192,5 +197,7 @@ OTHER
 ------------------------------------------------------------
 Fonts: Cairo (Bold, Black) and Lalezar — Google Fonts, SIL Open Font License 1.1
 Logo & character: دكتور علاش — github.com/aminemekaoui32-maker/dr3lach-assets
-Maps 'Messinian salinity crisis' stages: Wikimedia Commons, CC BY-SA 3.0 (see entries above)
+Maps: drawn for this video from Natural Earth data (public domain), see map entries above
+Sound design one-shots (sub drop, boom, swishes, pops, ticks, rumble, suck): synthesised for this video (med_video/sfx_synth.py)
+Background music: none
 Voice: ArabyVoice (voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea) , script v2 (med_video/script_v2.txt)

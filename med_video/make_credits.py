@@ -13,7 +13,7 @@ for c in sorted(foot, key=lambda c: c["shot"]):
     L.append("")
 L += ["MUSIC & SOUND EFFECTS (Openverse)", "-" * 60]
 for c in aud:
-    role = "MUSIC (used)" if c["file"] == "assets/music/cand2.mp3" else ("music candidate (not used)" if "music/" in c["file"] else "SFX")
+    role = "music candidate (not used: final mix has no background music)" if "music/" in c["file"] else "SFX (used)"
     L.append(f"[{role}] {c['file']}\n  Title: {c['title']}\n  Author: {c['creator']} ({c['source']})\n  URL: {c['url']}\n  License: {c['license']} ({c['license_url']})")
     if "BY" in c["license"]:
         L.append(f"  Attribution: \"{c['title']}\" by {c['creator']}, licensed under {c['license']} — {c['url']}")
@@ -21,6 +21,8 @@ for c in aud:
 L += ["OTHER", "-" * 60,
       "Fonts: Cairo (Bold, Black) and Lalezar — Google Fonts, SIL Open Font License 1.1",
       "Logo & character: دكتور علاش — github.com/aminemekaoui32-maker/dr3lach-assets",
-      "Maps 'Messinian salinity crisis' stages: Wikimedia Commons, CC BY-SA 3.0 (see entries above)",
+      "Maps: drawn for this video from Natural Earth data (public domain), see map entries above",
+      "Sound design one-shots (sub drop, boom, swishes, pops, ticks, rumble, suck): synthesised for this video (med_video/sfx_synth.py)",
+      "Background music: none",
       "Voice: ArabyVoice (voiceId 57e4df3d-1803-5cfb-9be6-84c9430275ea) , script v2 (med_video/script_v2.txt)", ""]
 open("output/credits.txt", "w").write("\n".join(L)); print(len(L), "lines")
