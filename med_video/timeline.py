@@ -10,8 +10,8 @@
 """
 import difflib, json, os, re, subprocess, sys, tempfile
 
-HIGHLIGHTS = ["6 ملايين عام", "600 ألف عام", "ألف واد", "10 متر", "جبل طارق", "المغرب"]
-COUNTERS = {"6": 6, "600": 600, "10": 10}  # number tokens that animate as a counter
+HIGHLIGHTS = ["ستة مليون سنة", "600 ألف عام", "ألف نهر أمازون", "عشر أمتار", "جبل طارق", "المغرب"]
+COUNTERS = {"ستة": 6, "600": 600, "عشر": 10}  # number tokens that count up (spoken-word numbers are shown as digits)
 
 
 def read_script(path):
@@ -57,7 +57,8 @@ def estimate(words, duration, start=0.35):
 
 def align(words, wav):
     with tempfile.TemporaryDirectory() as d:
-        subprocess.run(["npx", "--yes", "hyperframes", "transcribe", os.path.abspath(wav), "--model", "small",
+        import shutil; local = os.path.join(d, "voice.wav"); shutil.copy(wav, local)   # transcript.json lands next to the audio
+        subprocess.run(["npx", "--yes", "hyperframes", "transcribe", local, "--model", "small",
                         "--language", "ar", "--json"], cwd=d, check=True, stdout=subprocess.DEVNULL)
         tr = json.load(open(os.path.join(d, "transcript.json")))
     tw = tr if isinstance(tr, list) else tr.get("words", tr.get("segments", []))
@@ -132,7 +133,7 @@ def chunk(words):
         for i in c:
             t = {"text": words[i]["text"], "start": round(words[i]["start"], 3), "end": round(words[i]["end"], 3)}
             if i in in_hl: t["hl"] = True
-            if re.fullmatch(r"\d+", words[i]["text"]) and words[i]["text"] in COUNTERS: t["counter"] = COUNTERS[words[i]["text"]]
+            if words[i]["text"] in COUNTERS: t["counter"] = COUNTERS[words[i]["text"]]
             toks_out.append(t)
         out.append({"text": " ".join(t["text"] for t in toks_out), "start": toks_out[0]["start"],
                     "end": toks_out[-1]["end"], "section": words[c[0]]["section"], "words": toks_out})

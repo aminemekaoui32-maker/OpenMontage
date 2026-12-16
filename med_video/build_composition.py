@@ -11,19 +11,19 @@ HF = os.path.join(HERE, "hf")
 W, H = 1080, 1920
 
 # shot -> (anchor chunk index, media offset seconds, ken-burns move, focus_x for stills)
-SHOTS = [
-    ("hook_salt", 0, 0.0, "in"), ("hook_walk", 1, 0.5, "out"), ("hook_space", 2, 0, "in"),
-    ("story_crust", 3, 0.0, "left"),
-    ("story_map", 4, 0, "in"), ("climax_gibiss", 6, 0, "out"), ("story_map", 7, 0, "rif"),
-    ("story_rif", 8, 0.0, "in"), ("story_cracked", 10, 0.0, "out"), ("story_canal", 11, 0, "in"),
-    ("story_sun", 12, 0.0, "in"), ("story_seabed", 14, 0.0, "left"), ("story_drymap", 16, 0, "in"),
-    ("story_crystals", 17, 0.0, "out"),
-    ("hook2_storm", 18, 0.0, "in"), ("hook2_wave", 19, 0.0, "in"),
-    ("climax_floodmap", 20, 0, "in"), ("climax_gibspace", 22, 0, "out"), ("climax_breakers", 23, 0.0, "in"),
-    ("climax_torrent", 24, 0.0, "in"), ("climax_falls", 25, 0.0, "out"), ("climax_niagara", 26, 0.0, "in"),
-    ("climax_waves", 27, 0.0, "in"), ("hook_space", 29, 0, "out"), ("hook2_wave", 31, 3.0, "out"),
-    ("climax_gibaerial", 32, 0.0, "in"), ("climax_tangier", 34, 0, "left"),
-    ("outro_swim", 35, 0.0, "in"), ("outro_sunset", 37, 0.0, "out"),
+SHOTS = [  # anchored on the chunks of script v2 (output/timeline.json)
+    ("hook_walk", 0, 0.5, "out"), ("hook_salt", 1, 0.0, "in"), ("hook_space", 2, 0, "out"),
+    ("climax_gibaerial", 3, 0.0, "in"), ("story_crust", 4, 0.0, "left"),
+    ("story_map", 5, 0, "in"), ("climax_gibiss", 6, 0, "out"), ("climax_waves", 7, 0.0, "in"),
+    ("story_map", 8, 0, "rif"), ("story_rif", 10, 0.0, "in"), ("story_canal", 11, 0, "in"),
+    ("story_sun", 12, 0.0, "in"), ("story_cracked", 13, 0.0, "out"), ("story_seabed", 14, 0.0, "left"),
+    ("story_drymap", 15, 0, "in"),
+    ("hook2_storm", 16, 0.0, "in"), ("hook2_wave", 17, 0.0, "in"),
+    ("climax_floodmap", 18, 0, "in"), ("climax_breakers", 19, 0.0, "in"), ("climax_torrent", 20, 0.0, "in"),
+    ("climax_falls", 21, 0.0, "out"), ("climax_niagara", 22, 0.0, "in"), ("hook2_wave", 23, 3.0, "out"),
+    ("hook_space", 24, 0, "in"),
+    ("climax_gibspace", 25, 0, "out"), ("climax_gibaerial", 27, 3.0, "out"), ("climax_coast", 28, 1.0, "left"),
+    ("outro_swim", 29, 0.0, "in"), ("outro_sunset", 31, 0.0, "out"),
 ]
 WHIP_AT_SECTIONS = True
 # used only if a Wikimedia still could not be downloaded (rate limits): nearest-meaning substitute
@@ -152,7 +152,9 @@ def captions_scene(tl, D):
                           f'tl.fromTo(el,{{scale:1.6}},{{scale:1,duration:0.45,ease:"back.out(2)"}},{s});}})();')
             elif w.get("hl"):
                 spans.append(f'<span class="{cls}" id="h{i}_{j}">{txt}</span>')
-                js.append(f'tl.fromTo("#h{i}_{j}",{{scale:0.7}},{{scale:1,duration:0.35,ease:"back.out(2.2)"}},{round(max(s, w["start"] - 0.05), 3)});')
+                tw = round(max(s, w["start"] - 0.05), 3)   # full size in white until spoken, then pops to yellow (no layout gap)
+                js.append(f'tl.set("#h{i}_{j}",{{color:"#ffffff",scale:1}},{s});')
+                js.append(f'tl.fromTo("#h{i}_{j}",{{scale:1.3,color:"#F5B700"}},{{scale:1,color:"#F5B700",duration:0.35,ease:"back.out(2.2)",immediateRender:false}},{tw});')
             else:
                 spans.append(f'<span class="{cls}">{txt}</span>')
         els.append(f'<div id="c{i}" class="clip cap" data-start="{s}" data-duration="{round(e - s, 3)}" data-track-index="1">'
@@ -180,7 +182,7 @@ window.__timelines["captions"] = tl;
 
 
 def overlay_scene(tl, D, logo_svg):
-    end_t = round(tl["chunks"][-2]["start"] - 0.1, 3)   # end card from "واش كنتي عارف..."
+    end_t = round(tl["chunks"][-2]["start"] - 0.1, 3)   # end card from "كنتي عارف؟"
     return f"""<template>
 <style>
 {fonts_css()}

@@ -13,9 +13,9 @@
 </style>
 <div id="root" data-composition-id="overlay" data-width="1080" data-height="1920">
   <div id="ov-title" class="clip" data-start="0" data-duration="3" data-track-index="2"><span class="t" id="ov-tt">البحر الأبيض المتوسط نشف!</span></div>
-  <div id="ov-dim" class="clip" data-start="55.41" data-duration="3.59" data-track-index="2" style="opacity:0"></div>
-  <div id="ov-char" class="clip" data-start="55.41" data-duration="3.59" data-track-index="3"><img id="ov-chimg" src="assets/brand/dr3lach-character-talking.png" alt=""></div>
-  <div id="ov-logo" class="clip" data-start="0" data-duration="59.0" data-track-index="4"><div id="ov-lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <div id="ov-dim" class="clip" data-start="53.488" data-duration="2.852" data-track-index="2" style="opacity:0"></div>
+  <div id="ov-char" class="clip" data-start="53.488" data-duration="2.852" data-track-index="3"><img id="ov-chimg" src="assets/brand/dr3lach-character-talking.png" alt=""></div>
+  <div id="ov-logo" class="clip" data-start="0" data-duration="56.34" data-track-index="4"><div id="ov-lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
 <defs>
 <clipPath id="badgeClipW"><circle cx="300" cy="260" r="200"/></clipPath>
 </defs>
@@ -57,8 +57,8 @@
 const tl = gsap.timeline({paused:true});
 tl.fromTo("#ov-tt",{opacity:0,scale:1.25,filter:"blur(14px)"},{opacity:1,scale:1,filter:"blur(0px)",duration:0.35,ease:"expo.out"},0.05);
 tl.to("#ov-tt",{opacity:0,filter:"blur(10px)",duration:0.2,ease:"power2.in"},2.75);
-tl.fromTo("#ov-dim",{opacity:0},{opacity:0.45,duration:0.4,ease:"power2.out"},55.41);
-tl.fromTo("#ov-chimg",{opacity:0,scale:0.6,y:60},{opacity:1,scale:1,y:0,duration:0.6,ease:"back.out(1.6)"},55.41);
+tl.fromTo("#ov-dim",{opacity:0},{opacity:0.45,duration:0.4,ease:"power2.out"},53.488);
+tl.fromTo("#ov-chimg",{opacity:0,scale:0.6,y:60},{opacity:1,scale:1,y:0,duration:0.6,ease:"back.out(1.6)"},53.488);
 tl.fromTo("#ov-lg",{opacity:0,scale:0.7},{opacity:0.95,scale:1,duration:0.5,ease:"back.out(1.8)"},0.3);
 window.__timelines["overlay"] = tl;
 </script>
