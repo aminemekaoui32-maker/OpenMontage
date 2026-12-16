@@ -1,0 +1,16 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 402 Payment Required
+Connection: close
+Content-Length: 106
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: Accept-Ranges,Content-Range,Content-Length,X-Duration-Seconds,X-Balance-Seconds,durationSeconds,costSeconds,balanceSeconds
+Alt-Svc: h3=":443"; ma=86400
+Cf-Ray: a6af7385ec0c1399-ATL
+Connection: keep-alive
+Content-Type: application/json
+Date: Wed, 16 Dec 2026 17:36:37 GMT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xX0Z2V%2FRTQFEt79A6GSHDk%2FBZD62hvK9MqJGfwY%2FQ6ndSr7XdfTzBTFN4fzK9ot9%2F7k%2Bod3VE7%2FaysCP%2B5Q3mZN%2F5401YeadfZe97lHETVk%2B%2FZkmhPUScAmuMDcJJV0d2blfF%2B8%3D"}]}
+Server: cloudflare
+
