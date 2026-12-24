@@ -8,7 +8,7 @@ G=dict(warm="colorbalance=rs=.04:bs=-.06:rm=.05:bm=-.06:rh=.03:bh=-.04,eq=contra
  cool="colorbalance=rs=-.03:bs=.04:rm=-.03:bm=.03,eq=contrast=1.04:brightness=-.015:saturation=.74",
  law="eq=contrast=1.02:brightness=-.05:saturation=.85",
  sober="colorbalance=bs=.03:rm=-.02,eq=contrast=1.03:brightness=-.02:saturation=.62")
-FIX={'v38137':'colorlevels=rimax=.3:gimax=.3:bimax=.3,eq=gamma=1.3,','v198886':'eq=brightness=-.12,','v174006':'eq=brightness=-.12,','v172894':'eq=brightness=-.14,','v144573':'eq=gamma=1.4,','v155596':'eq=gamma=1.45,','i2842668':'eq=gamma=1.5,','v13498':'eq=gamma=1.35,','v46284':'eq=brightness=-.1,'}
+FIX={'v38137':'colorlevels=rimax=.55:gimax=.55:bimax=.55,gblur=sigma=2,eq=gamma=1.15,','v198886':'eq=brightness=-.12,','v174006':'eq=brightness=-.12,','v172894':'eq=brightness=-.14,','v144573':'eq=gamma=1.4,','v155596':'eq=gamma=1.45,','i2842668':'eq=gamma=1.5,','v13498':'eq=gamma=1.35,','v46284':'eq=brightness=-.1,'}
 def ff(*a):subprocess.run(['ffmpeg','-y','-v','error',*map(str,a)],check=True)
 def name(n,s):return f's{n:02d}'
 def one(a):
