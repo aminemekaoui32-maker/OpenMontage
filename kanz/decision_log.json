@@ -1,0 +1,7 @@
+{"version":"1.0","project_id":"kanz-video","pipeline":"hybrid","decisions":[
+{"category":"approval_policy","subject":"Full-run pre-authorization","picked":"No gates","reason":"Owner asked for an unattended run: decide alone, stop only if the narration cannot be made."},
+{"category":"render_runtime_selection","subject":"Composition runtime","picked":"hyperframes","options_considered":["hyperframes","remotion","ffmpeg"],"reason":"Requested explicitly by the owner."},
+{"category":"composition_mode","subject":"Authoring mode","picked":"atelier","reason":"Hand-authored single composition, no stock scene types."},
+{"category":"voice_selection","subject":"Narration TTS","picked":"gemini-3.8-flash-tts / en-us-mako","reason":"Requested by the owner; repo tool gemini_tts."},
+{"category":"music_selection","subject":"Background music","picked":"Stay the Course - Kevin MacLeod (CC BY 4.0)","rejected":"Pixabay music (403), Openverse audio (throttled), Wikimedia (429), Freesound (no key)"},
+{"category":"sfx_selection","subject":"Sound effects","picked":"Synthesized locally","rejected":"Same blocked sources as music"}]}

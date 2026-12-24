@@ -1,0 +1,500 @@
+<!doctype html><html lang="ar"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080"><title>kanz</title><script src="assets/gsap.min.js"></script><style>@font-face{font-family:Title;src:url(assets/Filson_Pro_Arabic_Trial_Black.otf)}@font-face{font-family:Body;src:url(assets/Filson_Pro_Arabic_Trial_Bold.otf)}@font-face{font-family:Sub;src:url(assets/CoFo_Sans_Pro_Arabic_Trial_Bold.ttf)}@font-face{font-family:Num;src:url(assets/Changa_ExtraBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#17110c}#root{position:relative;width:1920px;height:1080px;overflow:hidden;direction:rtl;font-family:Body;color:#fff}
+.full{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}video.full,.fill{object-fit:cover}.fill{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.ink{background:#1f1711}.card{position:absolute;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.hl{position:absolute;background:rgba(245,183,0,.42);mix-blend-mode:multiply;border-radius:8px;transform-origin:100% 50%}
+#scrim{z-index:150;background:linear-gradient(to top,rgba(12,8,5,.74),rgba(12,8,5,.42) 15%,rgba(12,8,5,0) 32%),radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 60%,rgba(8,5,3,.28) 100%)}
+#logo{position:absolute;z-index:260;left:44px;top:34px;width:128px;height:128px}
+.sub{position:absolute;left:160px;top:896px;width:1600px;height:110px;display:flex;align-items:center;justify-content:center;font-family:Sub;font-size:60px;line-height:1.35;text-align:center;white-space:nowrap;-webkit-text-stroke:7px rgba(15,10,6,.9);paint-order:stroke fill;text-shadow:0 4px 14px rgba(0,0,0,.6)}.sub em{font-style:normal;color:#ffc933}
+.dim{position:absolute;inset:0;background:rgba(14,9,6,.6)}.dim.soft{background:rgba(14,9,6,.34)}
+.tt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Title;font-size:150px;line-height:1.3;text-shadow:0 8px 40px rgba(0,0,0,.65)}#t2{color:#ffc933}
+.lab{position:absolute;right:64px;top:58px;background:#c1272d;color:#fff;font-size:42px;line-height:1.3;padding:14px 30px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.law{position:absolute;right:80px;top:50%;width:880px;margin-top:-20px;translate:0 -50%;background:#f7efdf;color:#1f1711;border-radius:28px;padding:38px 46px 30px;box-shadow:0 30px 90px rgba(0,0,0,.55)}
+.lh{display:flex;align-items:center;gap:32px;padding-bottom:26px;border-bottom:3px solid #dccdb0}.lh b{font:400 118px/1 Num;color:#c1272d}.lh h3{font:400 46px/1.35 Title}.lh p{font-size:34px;line-height:1.4;color:#6a5743}
+.row{display:flex;align-items:center;gap:26px;font-size:36px;line-height:1.45;padding:22px 0;white-space:nowrap}.row div{flex:1}.ico{width:62px;height:62px;flex:none;fill:none;stroke:#2f6b4f;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.cn{position:absolute;top:240px;width:1200px;text-align:center;text-shadow:0 8px 40px rgba(0,0,0,.6)}.num{direction:ltr;display:flex;justify-content:center;height:300px;font-family:Num;font-size:290px;color:#ffc933}.dg{height:300px;overflow:hidden}.st span{display:block;height:300px;line-height:300px;text-align:center}.cn p{font-family:Title;font-size:92px;line-height:1.4;margin-top:20px}
+.person{position:absolute;width:900px;height:900px;bottom:0}.person.mid{left:595px;bottom:auto;top:110px;width:730px;height:730px;border-radius:50%;overflow:hidden;background:#f5b700;border:12px solid #f7efdf}.person.mid img{top:6%}.person.left{left:90px;width:800px;height:800px}.person img{position:absolute;inset:0;width:100%;height:100%}.talk{opacity:0}.disc{position:absolute;left:7%;top:6%;width:86%;height:86%;border-radius:50%;background:#f5b700}
+.kh{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;font-family:Title;font-size:168px;line-height:1.35}#kh1{color:#ffc933}
+.cta{position:absolute;right:120px;top:250px;width:900px;display:flex;flex-direction:column;align-items:center;gap:80px}#bub{position:relative;background:#f7efdf;color:#1f1711;font-family:Title;font-size:76px;line-height:1.4;padding:44px 56px 54px;border-radius:44px;white-space:nowrap}#bub i{position:absolute;left:70px;bottom:-34px;width:70px;height:70px;background:#f7efdf;transform:rotate(45deg);border-radius:10px}#btn{background:#c1272d;color:#fff;font-family:Title;font-size:84px;line-height:1.3;padding:20px 90px 32px;border-radius:26px}</style></head><body>
+<div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-start="0" data-duration="178.86">
+<video id="s00" class="clip full" src="assets/s00.mp4" data-start="0" data-duration="2.88" data-track-index="0" muted playsinline style="z-index:10"></video>
+<video id="s01" class="clip full" src="assets/s01.mp4" data-start="2.88" data-duration="3.05" data-track-index="1" muted playsinline style="z-index:11"></video>
+<video id="s02" class="clip full" src="assets/s02.mp4" data-start="5.93" data-duration="1.87" data-track-index="0" muted playsinline style="z-index:12"></video>
+<div id="s03" class="clip full" data-start="7.35" data-duration="1.85" data-track-index="1" style="z-index:13;"><img id="s03_i" class="fill" src="assets/s03.jpg" style="transform-origin:50% 45%"></div>
+<div id="s04" class="clip full" data-start="8.75" data-duration="2.08" data-track-index="0" style="z-index:14;"><img id="s04_i" class="fill" src="assets/s04.jpg" style="transform-origin:52% 55%"></div>
+<div id="s05" class="clip full" data-start="10.38" data-duration="2.99" data-track-index="1" style="z-index:15;"><img id="s05_i" class="fill" src="assets/s05.jpg" style="transform-origin:50% 60%"></div>
+<video id="s06" class="clip full" src="assets/s06.mp4" data-start="12.92" data-duration="2.83" data-track-index="0" muted playsinline style="z-index:16"></video>
+<video id="s07" class="clip full" src="assets/s07.mp4" data-start="15.75" data-duration="2.45" data-track-index="1" muted playsinline style="z-index:17"></video>
+<div id="s08" class="clip full" data-start="17.75" data-duration="2.9" data-track-index="0" style="z-index:18;"><img id="s08_i" class="fill" src="assets/s08.jpg" style="transform-origin:42% 45%"></div>
+<div id="s09" class="clip full" data-start="20.2" data-duration="3.2" data-track-index="1" style="z-index:19;"><img id="s09_i" class="fill" src="assets/s09.jpg" style="transform-origin:50% 40%"></div>
+<div id="s10" class="clip full ink" data-start="22.95" data-duration="7.35" data-track-index="0" style="z-index:20;"><div class="person mid" id="doc"><div class="disc"></div><img id="doc_a" src="assets/dr3lach-character.png"><img id="doc_b" class="talk" src="assets/dr3lach-character-talking.png"></div></div>
+<div id="s11" class="clip full" data-start="29.85" data-duration="3.35" data-track-index="1" style="z-index:21;"><img id="s11_b" class="fill" src="assets/s11_bg.jpg"><div class="card" id="s11_c" style="width:1100px;height:819px;left:260px;top:69px"><img class="fill" src="assets/s11.png"></div></div>
+<div id="s12" class="clip full" data-start="32.75" data-duration="2.9" data-track-index="0" style="z-index:22;"><img id="s12_b" class="fill" src="assets/s12_bg.jpg"><div class="card" id="s12_c" style="width:1100px;height:819px;left:260px;top:69px"><img class="fill" src="assets/s12.png"></div></div>
+<div id="s13" class="clip full" data-start="35.2" data-duration="3.2" data-track-index="1" style="z-index:23;"><img id="s13_b" class="fill" src="assets/s13_bg.jpg"><div class="card" id="s13_c" style="width:1080px;height:805px;left:420px;top:76px"><img class="fill" src="assets/s13.png"></div></div>
+<div id="s14" class="clip full" data-start="37.95" data-duration="2.58" data-track-index="0" style="z-index:24;"><img id="s14_b" class="fill" src="assets/s14_bg.jpg"><div class="card" id="s14_c" style="width:1080px;height:805px;left:420px;top:76px"><img class="fill" src="assets/s14.png"></div></div>
+<div id="s15" class="clip full" data-start="40.08" data-duration="2.52" data-track-index="1" style="z-index:25;"><img id="s15_i" class="fill" src="assets/s15.jpg" style="transform-origin:60% 60%"></div>
+<div id="s16" class="clip full" data-start="42.6" data-duration="3.9" data-track-index="0" style="z-index:26;"><img id="s16_b" class="fill" src="assets/s16_bg.jpg"><div class="card" id="s16_c" style="width:790px;height:796px;left:565px;top:80px"><img class="fill" src="assets/s16.png"><div class="hl" id="s16_h" style="left:8%;top:64%;width:84%;height:27.5%"></div></div></div>
+<div id="s17" class="clip full" data-start="46.05" data-duration="2.3" data-track-index="1" style="z-index:27;"><img id="s17_i" class="fill" src="assets/s17.jpg" style="transform-origin:50% 50%"></div>
+<video id="s18" class="clip full" src="assets/s18.mp4" data-start="48.35" data-duration="1.27" data-track-index="0" muted playsinline style="z-index:28"></video>
+<video id="s19" class="clip full" src="assets/s19.mp4" data-start="49.62" data-duration="1.38" data-track-index="1" muted playsinline style="z-index:29"></video>
+<video id="s20" class="clip full" src="assets/s20.mp4" data-start="51.0" data-duration="1.85" data-track-index="0" muted playsinline style="z-index:30"></video>
+<div id="s21" class="clip full" data-start="52.4" data-duration="2.7" data-track-index="1" style="z-index:31;"><img id="s21_i" class="fill" src="assets/s21.jpg" style="transform-origin:55% 40%"></div>
+<video id="s22" class="clip full" src="assets/s22.mp4" data-start="54.65" data-duration="2.75" data-track-index="0" muted playsinline style="z-index:32"></video>
+<video id="s23" class="clip full" src="assets/s23.mp4" data-start="56.95" data-duration="2.95" data-track-index="1" muted playsinline style="z-index:33"></video>
+<div id="s24" class="clip full" data-start="59.45" data-duration="3.8" data-track-index="0" style="z-index:34;"><img id="s24_b" class="fill" src="assets/s24_bg.jpg"><div class="card" id="s24_c" style="width:548px;height:802px;left:686px;top:77px"><img class="fill" src="assets/s24.png"><div class="hl" id="s24_h" style="left:-3%;top:16.5%;width:106%;height:12%"></div></div></div>
+<video id="s25" class="clip full" src="assets/s25.mp4" data-start="62.8" data-duration="4.05" data-track-index="1" muted playsinline style="z-index:35"></video>
+<video id="s26" class="clip full" src="assets/s26.mp4" data-start="66.4" data-duration="3.9" data-track-index="0" muted playsinline style="z-index:36"></video>
+<video id="s27" class="clip full" src="assets/s27.mp4" data-start="69.85" data-duration="3.65" data-track-index="1" muted playsinline style="z-index:37"></video>
+<div id="s28" class="clip full" data-start="73.05" data-duration="3.18" data-track-index="0" style="z-index:38;"><img id="s28_i" class="fill" src="assets/s28.jpg" style="transform-origin:60% 45%"></div>
+<video id="s29" class="clip full" src="assets/s29.mp4" data-start="75.78" data-duration="2.1" data-track-index="1" muted playsinline style="z-index:39"></video>
+<div id="s30" class="clip full" data-start="77.88" data-duration="2.72" data-track-index="0" style="z-index:40;"><img id="s30_i" class="fill" src="assets/s30.jpg" style="transform-origin:35% 50%"></div>
+<div id="s31" class="clip full" data-start="80.15" data-duration="3.4" data-track-index="1" style="z-index:41;"><img id="s31_b" class="fill" src="assets/s31_bg.jpg"><div class="card" id="s31_c" style="width:960px;height:809px;left:480px;top:74px"><img class="fill" src="assets/s31.png"></div></div>
+<div id="s32" class="clip full" data-start="83.1" data-duration="4.35" data-track-index="0" style="z-index:42;"><img id="s32_b" class="fill" src="assets/s32_bg.jpg"><div class="card" id="s32_c" style="width:1000px;height:556px;left:460px;top:222px"><img class="fill" src="assets/s32.png"><div class="hl" id="s32_h" style="left:17%;top:20.6%;width:68%;height:12.8%"></div></div></div>
+<div id="s33" class="clip full" data-start="87.0" data-duration="4.05" data-track-index="1" style="z-index:43;"><img id="s33_i" class="fill" src="assets/s33.jpg" style="transform-origin:50% 50%"></div>
+<div id="s34" class="clip full" data-start="90.6" data-duration="3.3" data-track-index="0" style="z-index:44;"><img id="s34_i" class="fill" src="assets/s34.jpg" style="transform-origin:40% 40%"></div>
+<video id="s35" class="clip full" src="assets/s35.mp4" data-start="93.45" data-duration="2.5" data-track-index="1" muted playsinline style="z-index:45"></video>
+<div id="s36" class="clip full" data-start="95.5" data-duration="2.95" data-track-index="0" style="z-index:46;"><img id="s36_b" class="fill" src="assets/s36_bg.jpg"><div class="card" id="s36_c" style="width:700px;height:255px;left:150px;top:373px"><img class="fill" src="assets/s36.png"></div></div>
+<video id="s37" class="clip full" src="assets/s37.mp4" data-start="98.0" data-duration="3.85" data-track-index="1" muted playsinline style="z-index:47"></video>
+<video id="s38" class="clip full" src="assets/s38.mp4" data-start="101.4" data-duration="2.5" data-track-index="0" muted playsinline style="z-index:48"></video>
+<div id="s39" class="clip full" data-start="103.9" data-duration="3.15" data-track-index="1" style="z-index:49;"><img id="s39_i" class="fill" src="assets/s39.jpg" style="transform-origin:50% 40%"></div>
+<video id="s40" class="clip full" src="assets/s40.mp4" data-start="106.6" data-duration="2.7" data-track-index="0" muted playsinline style="z-index:50"></video>
+<div id="s41" class="clip full" data-start="108.85" data-duration="3.0" data-track-index="1" style="z-index:51;"><img id="s41_i" class="fill" src="assets/s41.jpg" style="transform-origin:60% 40%"></div>
+<video id="s42" class="clip full" src="assets/s42.mp4" data-start="111.4" data-duration="2.45" data-track-index="0" muted playsinline style="z-index:52"></video>
+<div id="s43" class="clip full" data-start="113.4" data-duration="2.65" data-track-index="1" style="z-index:53;"><img id="s43_b" class="fill" src="assets/s43_bg.jpg"><div class="card" id="s43_c" style="width:560px;height:355px;left:220px;top:323px"><img class="fill" src="assets/s43.png"></div></div>
+<video id="s44" class="clip full" src="assets/s44.mp4" data-start="115.6" data-duration="3.5" data-track-index="0" muted playsinline style="z-index:54"></video>
+<div id="s45" class="clip full" data-start="118.65" data-duration="4.6" data-track-index="1" style="z-index:55;"><img id="s45_b" class="fill" src="assets/s45_bg.jpg"><div class="card" id="s45_c" style="width:840px;height:803px;left:540px;top:77px"><img class="fill" src="assets/s45.png"><div class="hl" id="s45_h" style="left:5%;top:76%;width:91%;height:18.5%"></div></div></div>
+<div id="s46" class="clip full" data-start="122.8" data-duration="2.62" data-track-index="0" style="z-index:56;"><img id="s46_b" class="fill" src="assets/s46_bg.jpg"><div class="card" id="s46_c" style="width:760px;height:792px;left:220px;top:82px"><img class="fill" src="assets/s46.png"></div></div>
+<video id="s47" class="clip full" src="assets/s47.mp4" data-start="125.42" data-duration="1.68" data-track-index="1" muted playsinline style="z-index:57"></video>
+<video id="s48" class="clip full" src="assets/s48.mp4" data-start="127.1" data-duration="3.3" data-track-index="0" muted playsinline style="z-index:58"></video>
+<div id="s49" class="clip full" data-start="129.95" data-duration="3.3" data-track-index="1" style="z-index:59;"><img id="s49_b" class="fill" src="assets/s49_bg.jpg"><div class="card" id="s49_c" style="width:830px;height:794px;left:185px;top:81px"><img class="fill" src="assets/s49.png"></div></div>
+<video id="s50" class="clip full" src="assets/s50.mp4" data-start="132.8" data-duration="3.43" data-track-index="0" muted playsinline style="z-index:60"></video>
+<div id="s51" class="clip full" data-start="135.78" data-duration="2.89" data-track-index="1" style="z-index:61;"><img id="s51_i" class="fill" src="assets/s51.jpg" style="transform-origin:45% 60%"></div>
+<video id="s52" class="clip full" src="assets/s52.mp4" data-start="138.22" data-duration="2.58" data-track-index="0" muted playsinline style="z-index:62"></video>
+<div id="s53" class="clip full" data-start="140.35" data-duration="2.9" data-track-index="1" style="z-index:63;"><img id="s53_i" class="fill" src="assets/s53.jpg" style="transform-origin:50% 50%"></div>
+<video id="s54" class="clip full" src="assets/s54.mp4" data-start="142.8" data-duration="2.9" data-track-index="0" muted playsinline style="z-index:64"></video>
+<video id="s55" class="clip full" src="assets/s55.mp4" data-start="145.25" data-duration="2.55" data-track-index="1" muted playsinline style="z-index:65"></video>
+<video id="s56" class="clip full" src="assets/s56.mp4" data-start="147.35" data-duration="2.7" data-track-index="0" muted playsinline style="z-index:66"></video>
+<div id="s57" class="clip full" data-start="149.6" data-duration="2.45" data-track-index="1" style="z-index:67;"><img id="s57_i" class="fill" src="assets/s57.jpg" style="transform-origin:50% 50%"></div>
+<div id="s58" class="clip full" data-start="151.6" data-duration="2.75" data-track-index="0" style="z-index:68;"><img id="s58_i" class="fill" src="assets/s58.jpg" style="transform-origin:42% 45%"></div>
+<div id="s59" class="clip full" data-start="153.9" data-duration="3.05" data-track-index="1" style="z-index:69;"><img id="s59_i" class="fill" src="assets/s59.jpg" style="transform-origin:50% 50%"></div>
+<video id="s60" class="clip full" src="assets/s60.mp4" data-start="156.5" data-duration="2.9" data-track-index="0" muted playsinline style="z-index:70"></video>
+<div id="s61" class="clip full" data-start="158.95" data-duration="2.78" data-track-index="1" style="z-index:71;"><img id="s61_i" class="fill" src="assets/s61.jpg" style="transform-origin:40% 60%"></div>
+<div id="s62" class="clip full ink" data-start="161.28" data-duration="3.12" data-track-index="0" style="z-index:72;"><div class="kh"><div id="kh1">علم السلطة،</div><div id="kh2">وما تبيع ما تشري</div></div></div>
+<video id="s63" class="clip full" src="assets/s63.mp4" data-start="163.95" data-duration="3.7" data-track-index="1" muted playsinline style="z-index:73"></video>
+<video id="s64" class="clip full" src="assets/s64.mp4" data-start="167.2" data-duration="3.15" data-track-index="0" muted playsinline style="z-index:74"></video>
+<div id="s65" class="clip full" data-start="169.9" data-duration="2.1" data-track-index="1" style="z-index:75;"><img id="s65_i" class="fill" src="assets/s65.jpg" style="transform-origin:50% 60%"></div>
+<video id="s66" class="clip full" src="assets/s66.mp4" data-start="171.55" data-duration="2.52" data-track-index="0" muted playsinline style="z-index:76"></video>
+<div id="s67" class="clip full ink" data-start="173.62" data-duration="5.24" data-track-index="1" style="z-index:77;"><div class="person left" id="cta"><div class="disc"></div><img id="cta_a" src="assets/dr3lach-character.png"><img id="cta_b" class="talk" src="assets/dr3lach-character-talking.png"></div><div class="cta"><div id="bub"><span>كتب لينا ف الكومنتير</span><i></i></div><div id="btn">أبوني</div></div></div>
+<div id="A0w" class="clip full" data-start="62.86" data-duration="12.88" data-track-index="4" style="z-index:200;"><div class="law" id="A0"><div class="lh"><b>528</b><div><h3>الفصل 528</h3><p>القانون الجنائي</p></div></div><div class="row" id="A0r0"><svg class="ico" viewBox="0 0 64 64"><circle cx="32" cy="36" r="20"/><path d="M32 36V24M26 8h12M32 8v8M48 20l4-4"/></svg><div>تعلم السلطة ف 15 يوم</div></div><div class="row" id="A0r1"><svg class="ico" viewBox="0 0 64 64"><rect x="6" y="16" width="52" height="32" rx="4"/><circle cx="32" cy="32" r="8"/><path d="M14 32h2M48 32h2"/></svg><div>وإلا: غرامة</div></div><div class="row" id="A0r2"><svg class="ico" viewBox="0 0 64 64"><rect x="9" y="8" width="46" height="48" rx="4"/><path d="M20.5 8v48M32 8v48M43.5 8v48M9 32h46"/></svg><div>خدا الكنز بلا إذن: حتى 6 شهور حبس</div></div></div></div>
+<div id="C0w" class="clip full" data-start="93.4" data-duration="7.72" data-track-index="4" style="z-index:200;"><div class="law" id="C0"><div class="lh"><b>33.22</b><div><h3>القانون 33.22</h3><p>حماية التراث (يونيو 2025)</p></div></div><div class="row" id="C0r0"><svg class="ico" viewBox="0 0 64 64"><path d="M8 26L32 10l24 16zM14 28v20M26 28v20M38 28v20M50 28v20M8 54h48"/></svg><div>الحاجة الأثرية: ملك للدولة</div></div><div class="row" id="C0r1"><svg class="ico" viewBox="0 0 64 64"><path d="M10 26v12h8l24 12V14L18 26zM50 24c4 4 4 12 0 16M20 38l4 14h6l-3-11"/></svg><div>علم على الفور، وما تحركش داكشي</div></div><div class="row" id="C0r2"><svg class="ico" viewBox="0 0 64 64"><rect x="9" y="8" width="46" height="48" rx="4"/><path d="M20.5 8v48M32 8v48M43.5 8v48M9 32h46"/></svg><div>حتى 2 عام حبس، ولا غرامة حتى 20.000 درهم</div></div><div class="row" id="C0r3"><svg class="ico" viewBox="0 0 64 64"><path d="M4 20l12-4 16 6 16-6 12 4v20l-8 2-18 12-6-2-14-10-10-2zM32 22l-10 10c4 4 8 2 12-2l16 14"/></svg><div>اللي لقاه: تعويض / مول الأرض: والو</div></div></div></div>
+<div id="C1w" class="clip full" data-start="103.93" data-duration="14.57" data-track-index="4" style="z-index:200;"><div class="law" id="C1"><div class="lh"><b>33.22</b><div><h3>القانون 33.22</h3><p>حماية التراث (يونيو 2025)</p></div></div><div class="row" id="C1r0"><svg class="ico" viewBox="0 0 64 64"><path d="M8 26L32 10l24 16zM14 28v20M26 28v20M38 28v20M50 28v20M8 54h48"/></svg><div>الحاجة الأثرية: ملك للدولة</div></div><div class="row" id="C1r1"><svg class="ico" viewBox="0 0 64 64"><path d="M10 26v12h8l24 12V14L18 26zM50 24c4 4 4 12 0 16M20 38l4 14h6l-3-11"/></svg><div>علم على الفور، وما تحركش داكشي</div></div><div class="row" id="C1r2"><svg class="ico" viewBox="0 0 64 64"><rect x="9" y="8" width="46" height="48" rx="4"/><path d="M20.5 8v48M32 8v48M43.5 8v48M9 32h46"/></svg><div>حتى 2 عام حبس، ولا غرامة حتى 20.000 درهم</div></div><div class="row" id="C1r3"><svg class="ico" viewBox="0 0 64 64"><path d="M4 20l12-4 16 6 16-6 12 4v20l-8 2-18 12-6-2-14-10-10-2zM32 22l-10 10c4 4 8 2 12-2l16 14"/></svg><div>اللي لقاه: تعويض / مول الأرض: والو</div></div></div></div>
+<div id="n6" class="clip full" data-start="123.853" data-duration="1.567" data-track-index="5" style="z-index:210;"><div class="cn" id="n6c" style="left:790px"><div class="num"><div class="dg"><div class="st" id="n6d0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div></div></div><p>رجال</p></div></div>
+<div id="n5000" class="clip full" data-start="128.16" data-duration="1.77" data-track-index="5" style="z-index:210;"><div class="dim"></div><div class="cn" id="n5000c" style="left:360px"><div class="num"><div class="dg"><div class="st" id="n5000d0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div><div class="dg"><div class="st" id="n5000d1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div></div><div class="dg"><div class="st" id="n5000d2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div></div><div class="dg"><div class="st" id="n5000d3"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div></div></div><p>درهم كفالة</p></div></div>
+<div id="n5" class="clip full" data-start="131.597" data-duration="1.183" data-track-index="5" style="z-index:210;"><div class="cn" id="n5c" style="left:840px"><div class="num"><div class="dg"><div class="st" id="n5d0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div></div><p>سنين</p></div></div>
+<div id="n400" class="clip full" data-start="132.86" data-duration="2.88" data-track-index="5" style="z-index:210;"><div class="dim"></div><div class="cn" id="n400c" style="left:360px"><div class="num"><div class="dg"><div class="st" id="n400d0"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span></div></div><div class="dg"><div class="st" id="n400d1"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div></div><div class="dg"><div class="st" id="n400d2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></div></div></div><p>حكم</p></div></div>
+<div id="ttl" class="clip full" data-start="0" data-duration="2.86" data-track-index="6" style="z-index:220;"><div class="dim soft"></div><div class="tt"><div id="t1">لقيتي كنز فدارك…</div><div id="t2">واش ديالك؟</div></div></div>
+<div id="lb0" class="clip full" data-start="30.3" data-duration="2.45" data-track-index="7" style="z-index:230;"><div class="lab" id="lb0i">يوليوز 2025 - بني ملال</div></div>
+<div id="lb1" class="clip full" data-start="32.95" data-duration="2.25" data-track-index="7" style="z-index:230;"><div class="lab" id="lb1i">بن نسناس - يوتيوبر</div></div>
+<div id="lb2" class="clip full" data-start="120.0" data-duration="2.8" data-track-index="7" style="z-index:230;"><div class="lab" id="lb2i">فبراير 2025 - الرحامنة</div></div>
+<div id="lb3" class="clip full" data-start="153.97" data-duration="2.53" data-track-index="7" style="z-index:230;"><div class="lab" id="lb3i">زاكورة</div></div>
+<div id="c1" class="clip sub" data-start="2.881" data-duration="2.711" data-track-index="8" style="z-index:240;"><div id="c1i">وفجأة <em>الفاس</em> كيضرب ف شي حاجة.</div></div>
+<div id="c2" class="clip sub" data-start="5.963" data-duration="1.06" data-track-index="8" style="z-index:240;"><div id="c2i">كتحيد التراب،</div></div>
+<div id="c3" class="clip sub" data-start="7.043" data-duration="2.971" data-track-index="8" style="z-index:240;"><div id="c3i">وتلقا قدرة قديمة عامرة <em>بالذهب.</em></div></div>
+<div id="c4" class="clip sub" data-start="10.405" data-duration="2.13" data-track-index="8" style="z-index:240;"><div id="c4i">الدار ديالك، والأرض ديالك.</div></div>
+<div id="c5" class="clip sub" data-start="12.966" data-duration="2.491" data-track-index="8" style="z-index:240;"><div id="c5i">ولكن واش <em>الذهب</em> ديالك؟</div></div>
+<div id="c6" class="clip sub" data-start="15.847" data-duration="1.671" data-track-index="8" style="z-index:240;"><div id="c6i">الجواب غادي <em>يصدمك.</em></div></div>
+<div id="c7" class="clip sub" data-start="17.788" data-duration="1.581" data-track-index="8" style="z-index:240;"><div id="c7i">وبقا معايا حتى للآخر،</div></div>
+<div id="c8" class="clip sub" data-start="19.389" data-duration="0.8" data-track-index="8" style="z-index:240;"><div id="c8i">حيت غادي نقول ليك</div></div>
+<div id="c9" class="clip sub" data-start="20.209" data-duration="1.221" data-track-index="8" style="z-index:240;"><div id="c9i">شنو خاصك دير</div></div>
+<div id="c10" class="clip sub" data-start="21.45" data-duration="1.39" data-track-index="8" style="z-index:240;"><div id="c10i">باش ما تدخلش <em>للحبس.</em></div></div>
+<div id="c11" class="clip sub" data-start="23.01" data-duration="1.521" data-track-index="8" style="z-index:240;"><div id="c11i">أنا <em>الدكتور علاش،</em></div></div>
+<div id="c12" class="clip sub" data-start="24.551" data-duration="1.681" data-track-index="8" style="z-index:240;"><div id="c12i">وهادي قناتي كنقدّم فيها</div></div>
+<div id="c13" class="clip sub" data-start="26.252" data-duration="1.982" data-track-index="8" style="z-index:240;"><div id="c13i">جميع الأخبار وبزاف ديال المعلومات</div></div>
+<div id="c14" class="clip sub" data-start="28.254" data-duration="1.09" data-track-index="8" style="z-index:240;"><div id="c14i">اللي تقدر تفيدك.</div></div>
+<div id="c15" class="clip sub" data-start="30.415" data-duration="2.502" data-track-index="8" style="z-index:240;"><div id="c15i">ف يوليوز 2025،</div></div>
+<div id="c16" class="clip sub" data-start="32.937" data-duration="2.261" data-track-index="8" style="z-index:240;"><div id="c16i">اليوتيوبر المغربي <em>بن نسناس</em></div></div>
+<div id="c17" class="clip sub" data-start="35.218" data-duration="1.201" data-track-index="8" style="z-index:240;"><div id="c17i">دخل لقصر <em>مهجور</em></div></div>
+<div id="c18" class="clip sub" data-start="36.439" data-duration="1.331" data-track-index="8" style="z-index:240;"><div id="c18i">قريب من بني ملال،</div></div>
+<div id="c19" class="clip sub" data-start="38.0" data-duration="1.731" data-track-index="8" style="z-index:240;"><div id="c19i">ونشر فيديو كيقول فيه</div></div>
+<div id="c20" class="clip sub" data-start="40.122" data-duration="1.911" data-track-index="8" style="z-index:240;"><div id="c20i">لقيت كنز ديال <em>الذهب.</em></div></div>
+<div id="c21" class="clip sub" data-start="42.664" data-duration="1.801" data-track-index="8" style="z-index:240;"><div id="c21i">ولكن العائلة مولات القصر</div></div>
+<div id="c22" class="clip sub" data-start="44.485" data-duration="1.17" data-track-index="8" style="z-index:240;"><div id="c22i">دارت بيه <em>شكاية.</em></div></div>
+<div id="c23" class="clip sub" data-start="46.086" data-duration="1.891" data-track-index="8" style="z-index:240;"><div id="c23i">إذن الكنز، ديال <em>من؟</em></div></div>
+<div id="c24" class="clip sub" data-start="48.388" data-duration="1.22" data-track-index="8" style="z-index:240;"><div id="c24i">ديال اللي لقاه؟</div></div>
+<div id="c25" class="clip sub" data-start="49.628" data-duration="1.291" data-track-index="8" style="z-index:240;"><div id="c25i">ولا ديال مول <em>الأرض؟</em></div></div>
+<div id="c26" class="clip sub" data-start="51.069" data-duration="1.091" data-track-index="8" style="z-index:240;"><div id="c26i">ولا ديال <em>الدولة؟</em></div></div>
+<div id="c27" class="clip sub" data-start="52.43" data-duration="2.222" data-track-index="8" style="z-index:240;"><div id="c27i">بزاف كيقولو: <em>الأرض</em> ديالي،</div></div>
+<div id="c28" class="clip sub" data-start="54.672" data-duration="1.991" data-track-index="8" style="z-index:240;"><div id="c28i">يعني كلشي اللي تحتها ديالي.</div></div>
+<div id="c29" class="clip sub" data-start="56.994" data-duration="2.192" data-track-index="8" style="z-index:240;"><div id="c29i">ولكن <em>القانون</em> عندو رأي آخر.</div></div>
+<div id="c30" class="clip sub" data-start="59.516" data-duration="3.303" data-track-index="8" style="z-index:240;"><div id="c30i">الفصل <em>528</em> ديال القانون الجنائي كيقول:</div></div>
+<div id="c40" class="clip sub" data-start="75.81" data-duration="2.061" data-track-index="8" style="z-index:240;"><div id="c40i">ولكن <em>الصدمة</em> الحقيقية</div></div>
+<div id="c41" class="clip sub" data-start="77.891" data-duration="1.971" data-track-index="8" style="z-index:240;"><div id="c41i">هي إلا كان داكشي اللي لقيتي <em>قديم.</em></div></div>
+<div id="c42" class="clip sub" data-start="80.212" data-duration="2.921" data-track-index="8" style="z-index:240;"><div id="c42i">ف يونيو 2025، خرج القانون الجديد</div></div>
+<div id="c43" class="clip sub" data-start="83.153" data-duration="3.692" data-track-index="8" style="z-index:240;"><div id="c43i">ديال حماية <em>التراث،</em> رقم 33.22.</div></div>
+<div id="c44" class="clip sub" data-start="87.075" data-duration="1.321" data-track-index="8" style="z-index:240;"><div id="c44i">وهاد القانون كيحسب</div></div>
+<div id="c45" class="clip sub" data-start="88.416" data-duration="2.201" data-track-index="8" style="z-index:240;"><div id="c45i">حتى <em>النقود</em> القديمة من التراث،</div></div>
+<div id="c46" class="clip sub" data-start="90.637" data-duration="2.783" data-track-index="8" style="z-index:240;"><div id="c46i">وكيقول بلي أي حاجة أثرية تلقات،</div></div>
+<div id="c51" class="clip sub" data-start="101.462" data-duration="1.121" data-track-index="8" style="z-index:240;"><div id="c51i">واللي ما علمش،</div></div>
+<div id="c52" class="clip sub" data-start="102.603" data-duration="1.32" data-track-index="8" style="z-index:240;"><div id="c52i">ولا حفر بلا رخصة،</div></div>
+<div id="c61" class="clip sub" data-start="118.73" data-duration="1.951" data-track-index="8" style="z-index:240;"><div id="c61i">وهادشي ماشي غير كلام.</div></div>
+<div id="c62" class="clip sub" data-start="120.871" data-duration="1.961" data-track-index="8" style="z-index:240;"><div id="c62i">ف فبراير 2025،</div></div>
+<div id="c63" class="clip sub" data-start="122.852" data-duration="1.078" data-track-index="8" style="z-index:240;"><div id="c63i">الدرك ف <em>الرحامنة</em></div></div>
+<div id="c65" class="clip sub" data-start="125.454" data-duration="1.49" data-track-index="8" style="z-index:240;"><div id="c65i">وهوما كيحفرو <em>بالآلات.</em></div></div>
+<div id="c66" class="clip sub" data-start="127.154" data-duration="1.001" data-track-index="8" style="z-index:240;"><div id="c66i">وكل واحد خلص</div></div>
+<div id="c68" class="clip sub" data-start="130.016" data-duration="1.441" data-track-index="8" style="z-index:240;"><div id="c68i">والنيابة العامة قالت</div></div>
+<div id="c71" class="clip sub" data-start="135.819" data-duration="2.271" data-track-index="8" style="z-index:240;"><div id="c71i">كاملين مرتبطين بالبحث على الكنوز.</div></div>
+<div id="c72" class="clip sub" data-start="138.26" data-duration="1.911" data-track-index="8" style="z-index:240;"><div id="c72i">ولكن بقات <em>أخطر</em> نقطة،</div></div>
+<div id="c73" class="clip sub" data-start="140.401" data-duration="1.081" data-track-index="8" style="z-index:240;"><div id="c73i">وهي اللي غادي تحميك</div></div>
+<div id="c74" class="clip sub" data-start="141.502" data-duration="1.03" data-track-index="8" style="z-index:240;"><div id="c74i">نتا وولادك.</div></div>
+<div id="c75" class="clip sub" data-start="142.862" data-duration="1.261" data-track-index="8" style="z-index:240;"><div id="c75i">إلا جاك شي <em>فقيه</em> وقال ليك:</div></div>
+<div id="c76" class="clip sub" data-start="144.143" data-duration="1.121" data-track-index="8" style="z-index:240;"><div id="c76i">دارك فيها كنز،</div></div>
+<div id="c77" class="clip sub" data-start="145.284" data-duration="1.87" data-track-index="8" style="z-index:240;"><div id="c77i">غير عطيني <em>الفلوس</em> ديال البخور.</div></div>
+<div id="c78" class="clip sub" data-start="147.405" data-duration="1.65" data-track-index="8" style="z-index:240;"><div id="c78i">راه غالبا <em>نصاب.</em></div></div>
+<div id="c79" class="clip sub" data-start="149.646" data-duration="1.02" data-track-index="8" style="z-index:240;"><div id="c79i">وبعض العصابات وصلات</div></div>
+<div id="c80" class="clip sub" data-start="150.686" data-duration="0.941" data-track-index="8" style="z-index:240;"><div id="c80i">حتى للدراري الصغار</div></div>
+<div id="c81" class="clip sub" data-start="151.647" data-duration="1.91" data-track-index="8" style="z-index:240;"><div id="c81i">اللي كيسميوهم <em>زوهريين.</em></div></div>
+<div id="c82" class="clip sub" data-start="153.968" data-duration="2.541" data-track-index="8" style="z-index:240;"><div id="c82i">ف زاكورة، طفلة عندها خمس سنين</div></div>
+<div id="c83" class="clip sub" data-start="156.529" data-duration="1.911" data-track-index="8" style="z-index:240;"><div id="c83i">مشات <em>ضحية</em> ديال هاد الخرافة.</div></div>
+<div id="c84" class="clip sub" data-start="158.69" data-duration="2.271" data-track-index="8" style="z-index:240;"><div id="c84i">يعني إلا لقيتي شي حاجة،</div></div>
+<div id="c87" class="clip sub" data-start="163.993" data-duration="1.401" data-track-index="8" style="z-index:240;"><div id="c87i">حيت الكنز الحقيقي</div></div>
+<div id="c88" class="clip sub" data-start="165.414" data-duration="1.17" data-track-index="8" style="z-index:240;"><div id="c88i">هو تبقا <em>حر.</em></div></div>
+<div id="c89" class="clip sub" data-start="167.255" data-duration="1.7" data-track-index="8" style="z-index:240;"><div id="c89i">وانت، واش عمرك سمعتي</div></div>
+<div id="c90" class="clip sub" data-start="168.975" data-duration="2.151" data-track-index="8" style="z-index:240;"><div id="c90i">على شي واحد لقا <em>كنز</em> ف دارو؟</div></div>
+<div id="c91" class="clip sub" data-start="171.617" data-duration="1.65" data-track-index="8" style="z-index:240;"><div id="c91i">وشنو كنتي غادي دير ف بلاصتو؟</div></div>
+<div id="scrim" class="clip full" data-start="0" data-duration="178.86" data-track-index="3"></div>
+<div id="logo" class="clip" data-start="0" data-duration="178.86" data-track-index="9"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 600 600">
+<defs>
+<clipPath id="badgeClipW"><circle cx="300" cy="260" r="200"/></clipPath>
+</defs>
+<circle cx="300" cy="260" r="232" fill="#FFFFFF"/>
+<circle cx="300" cy="260" r="214" fill="#F5B700" stroke="#1A1A1A" stroke-width="14"/>
+<g clip-path="url(#badgeClipW)">
+<svg x="90" y="62" width="420" height="420" viewBox="190 120 700 700">
+<path d="M150 1080 C170 900 300 840 420 820 L660 820 C780 840 910 900 930 1080 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="14"/>
+<rect x="490" y="760" width="100" height="70" fill="#E5A97E"/>
+<circle cx="300" cy="580" r="46" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<circle cx="780" cy="580" r="46" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<ellipse cx="540" cy="580" rx="240" ry="250" fill="#E5A97E" stroke="#1A1A1A" stroke-width="14"/>
+<path d="M352 410 L728 410 L688 170 L392 170 Z" fill="#C1272D" stroke="#1A1A1A" stroke-width="14" stroke-linejoin="round"/>
+<ellipse cx="540" cy="170" rx="148" ry="26" fill="#9E1C22" stroke="#1A1A1A" stroke-width="14"/>
+<path d="M540 168 C600 160 680 190 700 250" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+<path d="M684 245 L716 245 L728 330 L672 330 Z" fill="#1A1A1A"/>
+<path d="M360 470 C400 440 450 432 480 448" fill="none" stroke="#1A1A1A" stroke-width="16" stroke-linecap="round"/>
+<path d="M600 456 C640 430 690 436 720 462" fill="none" stroke="#1A1A1A" stroke-width="16" stroke-linecap="round"/>
+<line x1="510" y1="560" x2="570" y2="560" stroke="#1A1A1A" stroke-width="14"/>
+<circle cx="440" cy="560" r="78" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="16"/>
+<circle cx="640" cy="560" r="78" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="16"/>
+<circle cx="458" cy="566" r="22" fill="#1A1A1A"/>
+<circle cx="658" cy="566" r="22" fill="#1A1A1A"/>
+<circle cx="466" cy="558" r="7" fill="#FFFFFF"/>
+<circle cx="666" cy="558" r="7" fill="#FFFFFF"/>
+<path d="M540 600 C520 650 525 680 556 676" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+<path d="M430 712 C470 680 520 690 540 706 C560 690 610 680 650 712 C620 740 570 736 540 722 C510 736 460 740 430 712 Z" fill="#3A2418" stroke="#1A1A1A" stroke-width="10" stroke-linejoin="round"/>
+<path d="M500 762 C530 778 570 776 596 756" fill="none" stroke="#1A1A1A" stroke-width="12" stroke-linecap="round"/>
+</svg>
+</g>
+<circle cx="300" cy="260" r="214" fill="none" stroke="#1A1A1A" stroke-width="14"/>
+<rect x="70" y="430" width="460" height="110" rx="55" fill="#C1272D" stroke="#1A1A1A" stroke-width="12"/>
+<rect x="64" y="424" width="472" height="122" rx="61" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+<text x="300" y="512" text-anchor="middle" font-family="Title" font-size="82" fill="#FFFFFF">دكتور علاش</text>
+</svg>
+</div>
+<audio id="mix" src="assets/mix.wav" data-start="0" data-duration="178.86" data-track-index="20" data-volume="1"></audio>
+</div><script>
+window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.fromTo("#s03_i",{scale:1.0},{scale:1.12,duration:1.85,ease:"none"},7.35);
+tl.fromTo("#s03",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},7.35);
+tl.fromTo("#s04_i",{scale:1.02},{scale:1.16,duration:2.08,ease:"none"},8.75);
+tl.fromTo("#s04",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},8.75);
+tl.fromTo("#s05_i",{scale:1.12},{scale:1.0,duration:2.99,ease:"none"},10.38);
+tl.fromTo("#s05",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},10.38);
+tl.fromTo("#s06",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},12.92);
+tl.fromTo("#s08_i",{scale:1.0},{scale:1.14,duration:2.9,ease:"none"},17.75);
+tl.fromTo("#s08",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},17.75);
+tl.fromTo("#s09_i",{scale:1.0},{scale:1.12,duration:3.2,ease:"none"},20.2);
+tl.fromTo("#s09",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},20.2);
+tl.set("#doc_b",{opacity:1},23.01);
+tl.set("#doc_b",{opacity:0},23.12);
+tl.set("#doc_b",{opacity:0},23.17);
+tl.set("#doc_b",{opacity:1},23.23);
+tl.set("#doc_b",{opacity:0},23.34);
+tl.set("#doc_b",{opacity:1},23.45);
+tl.set("#doc_b",{opacity:0},23.56);
+tl.set("#doc_b",{opacity:0},23.65);
+tl.set("#doc_b",{opacity:1},23.711);
+tl.set("#doc_b",{opacity:0},23.821);
+tl.set("#doc_b",{opacity:1},23.931);
+tl.set("#doc_b",{opacity:0},24.041);
+tl.set("#doc_b",{opacity:0},24.131);
+tl.set("#doc_b",{opacity:1},24.551);
+tl.set("#doc_b",{opacity:0},24.661);
+tl.set("#doc_b",{opacity:1},24.771);
+tl.set("#doc_b",{opacity:0},24.911);
+tl.set("#doc_b",{opacity:1},24.991);
+tl.set("#doc_b",{opacity:0},25.101);
+tl.set("#doc_b",{opacity:1},25.211);
+tl.set("#doc_b",{opacity:0},25.332);
+tl.set("#doc_b",{opacity:1},25.392);
+tl.set("#doc_b",{opacity:0},25.502);
+tl.set("#doc_b",{opacity:1},25.612);
+tl.set("#doc_b",{opacity:0},25.722);
+tl.set("#doc_b",{opacity:1},25.832);
+tl.set("#doc_b",{opacity:0},25.892);
+tl.set("#doc_b",{opacity:1},25.972);
+tl.set("#doc_b",{opacity:0},26.082);
+tl.set("#doc_b",{opacity:0},26.152);
+tl.set("#doc_b",{opacity:1},26.252);
+tl.set("#doc_b",{opacity:0},26.362);
+tl.set("#doc_b",{opacity:1},26.472);
+tl.set("#doc_b",{opacity:0},26.532);
+tl.set("#doc_b",{opacity:1},26.592);
+tl.set("#doc_b",{opacity:0},26.702);
+tl.set("#doc_b",{opacity:1},26.812);
+tl.set("#doc_b",{opacity:0},26.953);
+tl.set("#doc_b",{opacity:1},27.133);
+tl.set("#doc_b",{opacity:0},27.243);
+tl.set("#doc_b",{opacity:1},27.353);
+tl.set("#doc_b",{opacity:0},27.463);
+tl.set("#doc_b",{opacity:1},27.573);
+tl.set("#doc_b",{opacity:0},27.613);
+tl.set("#doc_b",{opacity:1},27.673);
+tl.set("#doc_b",{opacity:0},27.813);
+tl.set("#doc_b",{opacity:1},27.813);
+tl.set("#doc_b",{opacity:0},27.923);
+tl.set("#doc_b",{opacity:1},28.033);
+tl.set("#doc_b",{opacity:0},28.143);
+tl.set("#doc_b",{opacity:0},28.234);
+tl.set("#doc_b",{opacity:1},28.254);
+tl.set("#doc_b",{opacity:0},28.354);
+tl.set("#doc_b",{opacity:1},28.374);
+tl.set("#doc_b",{opacity:0},28.484);
+tl.set("#doc_b",{opacity:0},28.594);
+tl.set("#doc_b",{opacity:1},28.654);
+tl.set("#doc_b",{opacity:0},28.764);
+tl.set("#doc_b",{opacity:1},28.874);
+tl.set("#doc_b",{opacity:0},28.994);
+tl.fromTo("#doc",{y:120},{y:0,duration:.7,ease:"power3.out"},23.05);tl.fromTo("#doc .disc",{scale:.6},{scale:1,duration:.8,ease:"power3.out"},23.05);
+tl.fromTo("#s10",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},22.95);
+tl.fromTo("#s11_b",{scale:1.05},{scale:1.14,duration:3.35,ease:"none"},29.85);tl.fromTo("#s11_c",{scale:1.0},{scale:1.06,duration:3.35,ease:"none"},29.85);
+tl.fromTo("#s11",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},29.85);
+tl.fromTo("#s12_b",{scale:1.05},{scale:1.14,duration:2.9,ease:"none"},32.75);tl.fromTo("#s12_c",{scale:1.0},{scale:1.06,duration:2.9,ease:"none"},32.75);
+tl.fromTo("#s12",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},32.75);
+tl.fromTo("#s13_b",{scale:1.05},{scale:1.14,duration:3.2,ease:"none"},35.2);tl.fromTo("#s13_c",{scale:1.07},{scale:1.0,duration:3.2,ease:"none"},35.2);
+tl.fromTo("#s13",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},35.2);
+tl.fromTo("#s14_b",{scale:1.05},{scale:1.14,duration:2.58,ease:"none"},37.95);tl.fromTo("#s14_c",{scale:1.0},{scale:1.07,duration:2.58,ease:"none"},37.95);
+tl.fromTo("#s14",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},37.95);
+tl.fromTo("#s15_i",{scale:1.2},{scale:1.06,duration:2.52,ease:"none"},40.08);
+tl.fromTo("#s15",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},40.08);
+tl.fromTo("#s16_h",{scaleX:0},{scaleX:1,duration:.7,ease:"power2.inOut"},43.5);
+tl.fromTo("#s16_b",{scale:1.05},{scale:1.14,duration:3.9,ease:"none"},42.6);tl.fromTo("#s16_c",{scale:1.0},{scale:1.05,duration:3.9,ease:"none"},42.6);
+tl.fromTo("#s17_i",{scale:1.0},{scale:1.12,duration:2.3,ease:"none"},46.05);
+tl.fromTo("#s17",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},46.05);
+tl.fromTo("#s21_i",{scale:1.0},{scale:1.1,duration:2.7,ease:"none"},52.4);
+tl.fromTo("#s21",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},52.4);
+tl.fromTo("#s22",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},54.65);
+tl.fromTo("#s23",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},56.95);
+tl.fromTo("#s24_h",{scaleX:0},{scaleX:1,duration:.7,ease:"power2.inOut"},60.35);
+tl.fromTo("#s24_b",{scale:1.05},{scale:1.14,duration:3.8,ease:"none"},59.45);tl.fromTo("#s24_c",{scale:1.0},{scale:1.05,duration:3.8,ease:"none"},59.45);
+tl.fromTo("#s24",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},59.45);
+tl.fromTo("#s25",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},62.8);
+tl.fromTo("#s26",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},66.4);
+tl.fromTo("#s27",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},69.85);
+tl.fromTo("#s28_i",{scale:1.0},{scale:1.12,duration:3.18,ease:"none"},73.05);
+tl.fromTo("#s28",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},73.05);
+tl.fromTo("#s29",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},75.78);
+tl.fromTo("#s30_i",{scale:1.0},{scale:1.14,duration:2.72,ease:"none"},77.88);
+tl.fromTo("#s31_b",{scale:1.05},{scale:1.14,duration:3.4,ease:"none"},80.15);tl.fromTo("#s31_c",{scale:1.0},{scale:1.05,duration:3.4,ease:"none"},80.15);
+tl.fromTo("#s31",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},80.15);
+tl.fromTo("#s32_h",{scaleX:0},{scaleX:1,duration:.7,ease:"power2.inOut"},84.0);
+tl.fromTo("#s32_b",{scale:1.05},{scale:1.14,duration:4.35,ease:"none"},83.1);tl.fromTo("#s32_c",{scale:1.0},{scale:1.05,duration:4.35,ease:"none"},83.1);
+tl.fromTo("#s32",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},83.1);
+tl.fromTo("#s33_i",{scale:1.14},{scale:1.0,duration:4.05,ease:"none"},87.0);
+tl.fromTo("#s33",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},87.0);
+tl.fromTo("#s34_i",{scale:1.0},{scale:1.1,duration:3.3,ease:"none"},90.6);
+tl.fromTo("#s34",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},90.6);
+tl.fromTo("#s35",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},93.45);
+tl.fromTo("#s36_b",{scale:1.05},{scale:1.14,duration:2.95,ease:"none"},95.5);tl.fromTo("#s36_c",{scale:1.0},{scale:1.05,duration:2.95,ease:"none"},95.5);
+tl.fromTo("#s36",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},95.5);
+tl.fromTo("#s37",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},98.0);
+tl.fromTo("#s38",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},101.4);
+tl.fromTo("#s39_i",{scale:1.12},{scale:1.0,duration:3.15,ease:"none"},103.9);
+tl.fromTo("#s40",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},106.6);
+tl.fromTo("#s41_i",{scale:1.0},{scale:1.1,duration:3.0,ease:"none"},108.85);
+tl.fromTo("#s41",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},108.85);
+tl.fromTo("#s42",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},111.4);
+tl.fromTo("#s43_b",{scale:1.05},{scale:1.14,duration:2.65,ease:"none"},113.4);tl.fromTo("#s43_c",{scale:1.0},{scale:1.05,duration:2.65,ease:"none"},113.4);
+tl.fromTo("#s43",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},113.4);
+tl.fromTo("#s44",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},115.6);
+tl.fromTo("#s45_h",{scaleX:0},{scaleX:1,duration:.7,ease:"power2.inOut"},119.55);
+tl.fromTo("#s45_b",{scale:1.05},{scale:1.14,duration:4.6,ease:"none"},118.65);tl.fromTo("#s45_c",{scale:1.0},{scale:1.06,duration:4.6,ease:"none"},118.65);
+tl.fromTo("#s45",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},118.65);
+tl.fromTo("#s46_b",{scale:1.05},{scale:1.14,duration:2.62,ease:"none"},122.8);tl.fromTo("#s46_c",{scale:1.0},{scale:1.05,duration:2.62,ease:"none"},122.8);
+tl.fromTo("#s46",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},122.8);
+tl.fromTo("#s49_b",{scale:1.05},{scale:1.14,duration:3.3,ease:"none"},129.95);tl.fromTo("#s49_c",{scale:1.0},{scale:1.05,duration:3.3,ease:"none"},129.95);
+tl.fromTo("#s49",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},129.95);
+tl.fromTo("#s50",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},132.8);
+tl.fromTo("#s51_i",{scale:1.0},{scale:1.08,duration:2.89,ease:"none"},135.78);
+tl.fromTo("#s51",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},135.78);
+tl.fromTo("#s52",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},138.22);
+tl.fromTo("#s53_i",{scale:1.0},{scale:1.1,duration:2.9,ease:"none"},140.35);
+tl.fromTo("#s53",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},140.35);
+tl.fromTo("#s54",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},142.8);
+tl.fromTo("#s55",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},145.25);
+tl.fromTo("#s56",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},147.35);
+tl.fromTo("#s57_i",{scale:1.0},{scale:1.08,duration:2.45,ease:"none"},149.6);
+tl.fromTo("#s57",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},149.6);
+tl.fromTo("#s58_i",{scale:1.1},{scale:1.0,duration:2.75,ease:"none"},151.6);
+tl.fromTo("#s58",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},151.6);
+tl.fromTo("#s59_i",{scale:1.0},{scale:1.08,duration:3.05,ease:"none"},153.9);
+tl.fromTo("#s59",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},153.9);
+tl.fromTo("#s60",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},156.5);
+tl.fromTo("#s61_i",{scale:1.1},{scale:1.0,duration:2.78,ease:"none"},158.95);
+tl.fromTo("#s61",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},158.95);
+tl.fromTo("#kh1",{y:50,opacity:0},{y:0,opacity:1,duration:.45,ease:"power3.out"},161.281);tl.fromTo("#kh2",{y:50,opacity:0},{y:0,opacity:1,duration:.45,ease:"power3.out"},162.382);tl.fromTo(".kh",{scale:1},{scale:1.04,duration:3.12,ease:"none"},161.28);
+tl.fromTo("#s62",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},161.28);
+tl.fromTo("#s63",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},163.95);
+tl.fromTo("#s64",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},167.2);
+tl.fromTo("#s65_i",{scale:1.12},{scale:1.0,duration:2.1,ease:"none"},169.9);
+tl.fromTo("#s65",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},169.9);
+tl.fromTo("#s66",{opacity:0},{opacity:1,duration:.4,ease:"power1.inOut"},171.55);
+tl.set("#cta_b",{opacity:1},173.678);
+tl.set("#cta_b",{opacity:0},173.788);
+tl.set("#cta_b",{opacity:0},173.858);
+tl.set("#cta_b",{opacity:1},173.878);
+tl.set("#cta_b",{opacity:0},173.988);
+tl.set("#cta_b",{opacity:0},174.038);
+tl.set("#cta_b",{opacity:0},174.078);
+tl.set("#cta_b",{opacity:1},174.118);
+tl.set("#cta_b",{opacity:0},174.228);
+tl.set("#cta_b",{opacity:1},174.338);
+tl.set("#cta_b",{opacity:0},174.448);
+tl.set("#cta_b",{opacity:1},174.558);
+tl.set("#cta_b",{opacity:0},174.618);
+tl.set("#cta_b",{opacity:1},175.099);
+tl.set("#cta_b",{opacity:0},175.209);
+tl.set("#cta_b",{opacity:1},175.319);
+tl.set("#cta_b",{opacity:0},175.379);
+tl.set("#cta_b",{opacity:1},175.419);
+tl.set("#cta_b",{opacity:0},175.539);
+tl.set("#cta_b",{opacity:1},175.559);
+tl.set("#cta_b",{opacity:0},175.669);
+tl.set("#cta_b",{opacity:1},175.779);
+tl.set("#cta_b",{opacity:0},175.859);
+tl.set("#cta_b",{opacity:1},175.899);
+tl.set("#cta_b",{opacity:0},176.039);
+tl.set("#cta_b",{opacity:1},176.079);
+tl.set("#cta_b",{opacity:0},176.189);
+tl.set("#cta_b",{opacity:0},176.299);
+tl.set("#cta_b",{opacity:1},176.379);
+tl.set("#cta_b",{opacity:0},176.489);
+tl.set("#cta_b",{opacity:1},176.599);
+tl.set("#cta_b",{opacity:0},176.699);
+tl.set("#cta_b",{opacity:1},176.739);
+tl.set("#cta_b",{opacity:0},176.849);
+tl.set("#cta_b",{opacity:1},176.959);
+tl.set("#cta_b",{opacity:0},177.04);
+tl.set("#cta_b",{opacity:1},177.06);
+tl.set("#cta_b",{opacity:0},177.17);
+tl.set("#cta_b",{opacity:0},177.24);
+tl.set("#cta_b",{opacity:1},177.28);
+tl.set("#cta_b",{opacity:0},177.38);
+tl.set("#cta_b",{opacity:1},177.44);
+tl.set("#cta_b",{opacity:0},177.55);
+tl.set("#cta_b",{opacity:0},177.68);
+tl.fromTo("#cta",{x:-160},{x:0,duration:.7,ease:"power3.out"},173.67);tl.fromTo("#bub",{scale:.7,opacity:0},{scale:1,opacity:1,duration:.5,ease:"back.out(1.4)"},174.018);tl.fromTo("#btn",{y:60,opacity:0},{y:0,opacity:1,duration:.5,ease:"power3.out"},175.199);tl.to("#btn",{scale:.93,duration:.12,yoyo:true,repeat:1,ease:"power2.inOut"},176.499);
+tl.fromTo("#s67",{x:-1920},{x:0,duration:.42,ease:"power3.inOut"},173.62);
+tl.fromTo("#A0",{x:120,opacity:0},{x:0,opacity:1,duration:.5,ease:"power3.out"},62.86);tl.to("#A0",{opacity:0,duration:.3},75.44);
+tl.fromTo("#A0r0",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},65.081);
+tl.fromTo("#A0r1",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},67.543);
+tl.fromTo("#A0r2",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},69.905);
+tl.fromTo("#C0",{x:120,opacity:0},{x:0,opacity:1,duration:.5,ease:"power3.out"},93.4);tl.to("#C0",{opacity:0,duration:.3},100.82);
+tl.fromTo("#C0r0",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},93.478);
+tl.fromTo("#C0r1",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},95.559);
+tl.fromTo("#C0r2",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},103.943);
+tl.fromTo("#C0r3",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},111.447);
+tl.fromTo("#C1",{x:120,opacity:0},{x:0,opacity:1,duration:.5,ease:"power3.out"},103.93);tl.to("#C1",{opacity:0,duration:.3},118.2);
+tl.fromTo("#C1r2",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},103.943);
+tl.fromTo("#C1r3",{opacity:.16,x:24},{opacity:1,x:0,duration:.45,ease:"power2.out"},111.447);
+tl.fromTo("#n6d0",{y:0},{y:-4800,duration:0.75,ease:"power3.out"},123.853);
+tl.fromTo("#n6",{opacity:0},{opacity:1,duration:.22},123.853);
+tl.fromTo("#n5000d0",{y:0},{y:-4500,duration:0.75,ease:"power3.out"},128.16);
+tl.fromTo("#n5000d1",{y:0},{y:-6000,duration:0.85,ease:"power3.out"},128.16);
+tl.fromTo("#n5000d2",{y:0},{y:-6000,duration:0.95,ease:"power3.out"},128.16);
+tl.fromTo("#n5000d3",{y:0},{y:-6000,duration:1.05,ease:"power3.out"},128.16);
+tl.fromTo("#n5000",{opacity:0},{opacity:1,duration:.22},128.16);
+tl.fromTo("#n5d0",{y:0},{y:-4500,duration:0.75,ease:"power3.out"},131.597);
+tl.fromTo("#n5",{opacity:0},{opacity:1,duration:.22},131.597);
+tl.fromTo("#n400d0",{y:0},{y:-4200,duration:0.75,ease:"power3.out"},132.86);
+tl.fromTo("#n400d1",{y:0},{y:-6000,duration:0.85,ease:"power3.out"},132.86);
+tl.fromTo("#n400d2",{y:0},{y:-6000,duration:0.95,ease:"power3.out"},132.86);
+tl.fromTo("#n400",{opacity:0},{opacity:1,duration:.22},132.86);
+tl.fromTo("#t1",{y:40,opacity:0},{y:0,opacity:1,duration:.45,ease:"power3.out"},.05);tl.fromTo("#t2",{y:40,opacity:0},{y:0,opacity:1,duration:.45,ease:"power3.out"},.5);tl.to("#ttl",{opacity:0,duration:.25},2.6);
+tl.fromTo("#lb0i",{x:60,opacity:0},{x:0,opacity:1,duration:.4,ease:"power3.out"},30.3);tl.to("#lb0i",{opacity:0,duration:.25},32.5);
+tl.fromTo("#lb1i",{x:60,opacity:0},{x:0,opacity:1,duration:.4,ease:"power3.out"},32.95);tl.to("#lb1i",{opacity:0,duration:.25},34.95);
+tl.fromTo("#lb2i",{x:60,opacity:0},{x:0,opacity:1,duration:.4,ease:"power3.out"},120.0);tl.to("#lb2i",{opacity:0,duration:.25},122.55);
+tl.fromTo("#lb3i",{x:60,opacity:0},{x:0,opacity:1,duration:.4,ease:"power3.out"},153.97);tl.to("#lb3i",{opacity:0,duration:.25},156.25);
+tl.fromTo("#c1i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},2.881);
+tl.fromTo("#c2i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},5.963);
+tl.fromTo("#c3i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},7.043);
+tl.fromTo("#c4i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},10.405);
+tl.fromTo("#c5i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},12.966);
+tl.fromTo("#c6i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},15.847);
+tl.fromTo("#c7i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},17.788);
+tl.fromTo("#c8i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},19.389);
+tl.fromTo("#c9i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},20.209);
+tl.fromTo("#c10i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},21.45);
+tl.fromTo("#c11i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},23.01);
+tl.fromTo("#c12i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},24.551);
+tl.fromTo("#c13i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},26.252);
+tl.fromTo("#c14i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},28.254);
+tl.fromTo("#c15i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},30.415);
+tl.fromTo("#c16i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},32.937);
+tl.fromTo("#c17i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},35.218);
+tl.fromTo("#c18i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},36.439);
+tl.fromTo("#c19i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},38.0);
+tl.fromTo("#c20i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},40.122);
+tl.fromTo("#c21i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},42.664);
+tl.fromTo("#c22i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},44.485);
+tl.fromTo("#c23i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},46.086);
+tl.fromTo("#c24i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},48.388);
+tl.fromTo("#c25i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},49.628);
+tl.fromTo("#c26i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},51.069);
+tl.fromTo("#c27i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},52.43);
+tl.fromTo("#c28i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},54.672);
+tl.fromTo("#c29i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},56.994);
+tl.fromTo("#c30i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},59.516);
+tl.fromTo("#c40i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},75.81);
+tl.fromTo("#c41i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},77.891);
+tl.fromTo("#c42i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},80.212);
+tl.fromTo("#c43i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},83.153);
+tl.fromTo("#c44i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},87.075);
+tl.fromTo("#c45i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},88.416);
+tl.fromTo("#c46i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},90.637);
+tl.fromTo("#c51i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},101.462);
+tl.fromTo("#c52i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},102.603);
+tl.fromTo("#c61i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},118.73);
+tl.fromTo("#c62i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},120.871);
+tl.fromTo("#c63i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},122.852);
+tl.fromTo("#c65i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},125.454);
+tl.fromTo("#c66i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},127.154);
+tl.fromTo("#c68i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},130.016);
+tl.fromTo("#c71i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},135.819);
+tl.fromTo("#c72i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},138.26);
+tl.fromTo("#c73i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},140.401);
+tl.fromTo("#c74i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},141.502);
+tl.fromTo("#c75i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},142.862);
+tl.fromTo("#c76i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},144.143);
+tl.fromTo("#c77i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},145.284);
+tl.fromTo("#c78i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},147.405);
+tl.fromTo("#c79i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},149.646);
+tl.fromTo("#c80i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},150.686);
+tl.fromTo("#c81i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},151.647);
+tl.fromTo("#c82i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},153.968);
+tl.fromTo("#c83i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},156.529);
+tl.fromTo("#c84i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},158.69);
+tl.fromTo("#c87i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},163.993);
+tl.fromTo("#c88i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},165.414);
+tl.fromTo("#c89i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},167.255);
+tl.fromTo("#c90i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},168.975);
+tl.fromTo("#c91i",{y:10,opacity:0},{y:0,opacity:1,duration:.12,ease:"power2.out"},171.617);
+window.__timelines["main"]=tl;</script></body></html>

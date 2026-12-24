@@ -116,3 +116,10 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# kanz-video: trial fonts may not be redistributed; stock/graded clips are rebuilt by kanz/scripts
+assets/fonts/
+assets/footage/*.mp4
+assets/footage/*.jpg
+kanz/hyperframes/assets/
+kanz/hyperframes/.hyperframes/
