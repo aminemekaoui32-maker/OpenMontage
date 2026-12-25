@@ -23,7 +23,7 @@ def one(a):
     if k=='v':
         ff('-ss',o['ss'],'-t',d+.3,'-i',F/f'{src}.mp4','-an','-vf',f"scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,{FIX.get(src,'')}{G},fps=30,tpad=stop_mode=clone:stop_duration=6,format=yuv420p",'-t',d,'-c:v','libx264','-crf',17,'-preset','fast','-g',15,'-keyint_min',15,'-sc_threshold',0,'-movflags','+faststart',A/f'{b}.mp4')
     elif k=='i':
-        ff('-i',F/f'{src}.jpg','-vf',f"scale=2208:1242:force_original_aspect_ratio=increase:flags=lanczos,crop=2208:1242,unsharp=5:5:.4,{FIX.get(src,'')}{G}",'-q:v',2,A/f'{b}.jpg')
+        ff(*(['-ss',o['ss'],'-i',F/f'{src}.mp4','-frames:v',1] if src[0]=='v' else ['-i',F/f'{src}.jpg']),'-vf',f"scale=2208:1242:force_original_aspect_ratio=increase:flags=lanczos,crop=2208:1242,unsharp=5:5:.4,{FIX.get(src,'')}{G}",'-q:v',2,A/f'{b}.jpg')
     elif k=='my':
         im=owner(src);h=round(im.width*9/16)
         if h>im.height:w=round(im.height*16/9);x=(im.width-w)//2;im=im.crop((x,0,x+w,im.height))

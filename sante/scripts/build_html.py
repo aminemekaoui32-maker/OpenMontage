@@ -74,7 +74,7 @@ lab(0,W(83),W(83)+3,'14 دجنبر','المجلس الوزاري',True);lab(1,W(
 lab(2,P(37)+.15,P(37)+2.95,'يونس بجيجو','وزير الصحة',True);lab(3,W(355),W(355)+3,'24 دجنبر','الرباط',True)
 # ---------- five points
 for i,(p,x) in enumerate([(44,'الاستقبال'),(58,'المواعيد'),(63,'الدوا'),(67,'الآلات'),(72,'المستعجلات')]):
-    s=P(p)+.15;e=s+3.2;pt='side pt' if p==72 else 'lab pt'
+    s=P(p)+.15;e=min(s+3.2,P(73)-.02) if p==72 else s+3.2;pt='side pt' if p==72 else 'lab pt'
     clip(f'pt{i}','full',s,e,7,f'<div class="{pt}" id="pt{i}i"><b>{i+1}.</b><span>{x}</span></div>',330);ft(f'#pt{i}i','x:50,opacity:0','x:0,opacity:1,duration:.4,ease:"power3.out"',s);out(f'#pt{i}i',e-.25)
 # ---------- deadline timeline (right to left)
 s,e=P(88)+.1,P(94);NODES=[(332,'72','ساعة','تقرير'),(340,'7','أيام','البرنامج'),(346,'30','يوم','الحصيلة اللولة'),(350,'3','شهور','الحصيلة الثانية')]
