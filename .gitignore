@@ -126,3 +126,4 @@ sante/hyperframes/.hyperframes/
 
 # owner request: finished videos are never committed
 output/*.mp4
+sante/tts_requests.log
