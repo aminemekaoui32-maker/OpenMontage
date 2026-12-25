@@ -1,0 +1,8 @@
+{"project":"sante","pipeline":"hybrid (footage + owner stills, HyperFrames composition)","decisions":[
+{"stage":"voice","choice":"gemini-3.8-flash-tts, voice en-us-mako, one shared style prompt in speech_metadata","why":"owner's fixed voice; no substitute allowed"},
+{"stage":"fonts","choice":"Changa only (ExtraBold/Bold/SemiBold)","why":"the only supplied family that is not a trial and covers every weight; no re-render needed before public release"},
+{"stage":"images","choice":"Real-ESRGAN for buildings, logo, ambulance; Lanczos for every photo with people, and for the ministry facade where the AI redrew lettering","why":"faces and text must stay true"},
+{"stage":"images","choice":"photos with people or the King shown whole in a card, labels beside them, subtitles below them","why":"no crop, no text over them, no upscaling blur"},
+{"stage":"privacy","choice":"faces blurred in the two emergency-room photos","why":"brief forbids recognisable patients"},
+{"stage":"music","choice":"Immersed, Kevin MacLeod (CC BY 4.0)","why":"calm piano and strings, long enough without a loop; Pixabay music returned 403"},
+{"stage":"delivery","choice":"the video file is not committed","why":"owner asked that videos never go to GitHub again; the repository is public"}]}

@@ -116,3 +116,13 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# sante-video: trial fonts (licence forbids redistribution), refetchable stock, render intermediates
+assets/fonts/
+assets/footage/*.mp4
+assets/footage/*.jpg
+sante/hyperframes/assets/
+sante/hyperframes/.hyperframes/
+
+# owner request: finished videos are never committed
+output/*.mp4
