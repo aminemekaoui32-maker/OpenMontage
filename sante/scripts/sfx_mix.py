@@ -55,11 +55,14 @@ for i,xv in enumerate(a):y+= (xv-y)*(.25 if xv>y else .025);g[i]=y
 duck=10**(-4*np.interp(np.arange(L),np.arange(len(g))*step,g)/20)
 tt=np.arange(L)/SR;z=np.interp(tt,[0,1,K0-1,K0+.5,K1-.5,K1+1,TOT-2,TOT],[0,1,1,.7,.7,1,1,0])
 m*=(duck*z)[:,None]
-mix=v[:,None]+fx[:,None]+m;print('music under voice dB',round(20*np.log10(np.sqrt((m[act>0]**2).mean())/vr),1))
+NOMUSIC='nomusic' in sys.argv;OUT='mix_nomusic.wav' if NOMUSIC else 'mix.wav'   # 'nomusic': voice + SFX only
+if NOMUSIC: m*=0
+mix=v[:,None]+fx[:,None]+m
+if not NOMUSIC: print('music under voice dB',round(20*np.log10(np.sqrt((m[act>0]**2).mean())/vr),1))
 O=R/'output';wr(O/'_pre.wav',mix/max(1,abs(mix).max()/.98))
 def meas(p,x=''):
     e=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(p),'-af',f'{x}loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr;return json.loads(e[e.rindex('{'):e.rindex('}')+1])
 pre='acompressor=threshold=-14dB:ratio=2:attack=5:release=80:makeup=1.6,alimiter=limit=0.7:level=0:attack=3:release=60,'
 q=meas(O/'_pre.wav',pre)
-subprocess.run(['ffmpeg','-y','-v','error','-i',str(O/'_pre.wav'),'-af',f"{pre}loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={q['input_i']}:measured_TP={q['input_tp']}:measured_LRA={q['input_lra']}:measured_thresh={q['input_thresh']}:offset={q['target_offset']}:linear=true",'-ar','48000','-c:a','pcm_s16le',str(O/'mix.wav')],check=True)
-(O/'_pre.wav').unlink();r=meas(O/'mix.wav');print('final',r['input_i'],'LUFS TP',r['input_tp'],q)
+subprocess.run(['ffmpeg','-y','-v','error','-i',str(O/'_pre.wav'),'-af',f"{pre}loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={q['input_i']}:measured_TP={q['input_tp']}:measured_LRA={q['input_lra']}:measured_thresh={q['input_thresh']}:offset={q['target_offset']}:linear=true",'-ar','48000','-c:a','pcm_s16le',str(O/OUT)],check=True)
+(O/'_pre.wav').unlink();r=meas(O/OUT);print('final',r['input_i'],'LUFS TP',r['input_tp'],q)

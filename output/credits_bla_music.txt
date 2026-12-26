@@ -1,0 +1,77 @@
+CREDITS
+
+الصور ديال القناة: assets/my_images (20 صورة) - من عند المالك
+اللوغو والشخصية: dr3lach-assets - من عند المالك
+الصوت: Gemini TTS (gemini-3.8-flash-tts)، صوت Mako
+الخط: Changa - من عند المالك
+
+== لقطات Pixabay ==
+i10045176.jpg | https://pixabay.com/photos/calendar-meeting-planning-10045176/ | Ralf1403 | Pixabay Content License | 1:34.4
+i10562969.jpg | https://pixabay.com/photos/nurse-hospital-corridor-hospital-10562969/ | Sohidullah007 | Pixabay Content License | 1:18.1
+i111092.jpg | https://pixabay.com/photos/wc-barrier-free-toilet-disabled-111092/ | Lanz-Andy | Pixabay Content License | 1:26.8
+i1228427.jpg | https://pixabay.com/photos/bathroom-bath-toilet-bathroom-sink-1228427/ | cocoparisienne | Pixabay Content License | 3:17.1
+i1228627.jpg | https://pixabay.com/photos/doctor-tomograph-study-hospital-1228627/ | valelopardo | Pixabay Content License | 3:49.4
+i1338585.jpg | https://pixabay.com/photos/hospital-ward-hospital-1338585/ | vitalworks | Pixabay Content License | 0:42.0
+i1594962.jpg | https://pixabay.com/photos/opinion-poll-opinion-polling-survey-1594962/ | andibreit | Pixabay Content License | 3:38.0
+i1614223.jpg | https://pixabay.com/photos/files-paper-office-paperwork-stack-1614223/ | myrfa | Pixabay Content License | 3:24.1
+i1685611.jpg | https://pixabay.com/photos/stretcher-litter-emergency-hospital-1685611/ | 2204574 | Pixabay Content License | 1:59.8
+i170128.jpg | https://pixabay.com/photos/mosque-rabat-unfinished-ruins-170128/ | Larsonb | Pixabay Content License | 0:46.5
+i1802679.jpg | https://pixabay.com/photos/hospital-bed-doctor-surgery-1802679/ | 1662222 | Pixabay Content License | 0:10.7
+i1802680.jpg | https://pixabay.com/photos/hospital-bed-doctor-surgery-1802680/ | 1662222 | Pixabay Content License | 1:38.6
+i1850170.jpg | https://pixabay.com/photos/archive-boxes-shelf-folders-1850170/ | Pexels | Pixabay Content License | 1:06.9
+i1853400.jpg | https://pixabay.com/photos/medications-tablets-medicine-cure-1853400/ | Pexels | Pixabay Content License | 1:42.2
+i2093368.jpg | https://pixabay.com/photos/chairs-red-red-chairs-seating-2093368/ | ulleo | Pixabay Content License | 1:36.4
+i2313804.jpg | https://pixabay.com/photos/checklist-check-yes-or-no-decision-2313804/ | MorganK | Pixabay Content License | 2:18.0
+i2607295.jpg | https://pixabay.com/photos/doctors-hospital-people-health-2607295/ | StockSnap | Pixabay Content License | 0:19.2, 3:26.5
+i2813897.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813897/ | jarmoluk | Pixabay Content License | 1:54.5, 3:34.5
+i2813899.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813899/ | jarmoluk | Pixabay Content License | 1:49.6
+i2813902.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813902/ | jarmoluk | Pixabay Content License | 0:16.3
+i2813911.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813911/ | jarmoluk | Pixabay Content License | 1:56.4
+i2813912.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813912/ | jarmoluk | Pixabay Content License | 0:02.5
+i2813914.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2813914/ | jarmoluk | Pixabay Content License | 3:20.1
+i2815637.jpg | https://pixabay.com/photos/mri-magnetic-resonance-imaging-2815637/ | jarmoluk | Pixabay Content License | 0:00.0
+i3664447.jpg | https://pixabay.com/photos/name-tag-card-holder-plastic-office-3664447/ | BRRT | Pixabay Content License | 1:21.3
+i3930337.jpg | https://pixabay.com/photos/collector-documents-office-folder-3930337/ | Angelo_Giordano | Pixabay Content License | 0:17.4
+i407402.jpg | https://pixabay.com/photos/medical-care-medicine-health-407402/ | KokiHanada | Pixabay Content License | 1:47.3
+i4135835.jpg | https://pixabay.com/photos/hospice-care-elderly-patient-4135835/ | AndrzejRembowski | Pixabay Content License | 1:31.6, 2:48.3
+i428334.jpg | https://pixabay.com/photos/document-agreement-documents-sign-428334/ | jarmoluk | Pixabay Content License | 3:12.9
+i431943.jpg | https://pixabay.com/photos/people-foot-waiting-line-queue-431943/ | aykapog | Pixabay Content License | 3:01.9
+i453116.jpg | https://pixabay.com/photos/out-of-order-not-in-service-order-453116/ | sverneophx | Pixabay Content License | 0:04.4
+i4922358.jpg | https://pixabay.com/photos/chair-seats-airport-4922358/ | oh0725 | Pixabay Content License | 0:05.8, 3:51.4
+i4936321.jpg | https://pixabay.com/photos/rescue-service-ambulance-4936321/ | AlexDE | Pixabay Content License | 2:02.9
+i509938.jpg | https://pixabay.com/photos/ct-hospital-computed-tomography-509938/ | edusoft | Pixabay Content License | 3:47.3
+i5380238.jpg | https://pixabay.com/photos/operation-lamp-medicine-5380238/ | Tho-Ge | Pixabay Content License | 2:09.6
+i563427.jpg | https://pixabay.com/photos/medical-appointment-doctor-563427/ | DarkoStojanovic | Pixabay Content License | 1:37.4
+i563428.jpg | https://pixabay.com/photos/doctor-medical-medicine-health-563428/ | DarkoStojanovic | Pixabay Content License | 2:13.2, 3:32.1
+i5979687.jpg | https://pixabay.com/photos/operating-room-hospital-clean-or-5979687/ | mspark0 | Pixabay Content License | 0:44.8
+i5979689.jpg | https://pixabay.com/photos/hallway-hospital-clean-rooms-doors-5979689/ | mspark0 | Pixabay Content License | 1:15.8, 2:19.6, 3:22.0
+i6497490.jpg | https://pixabay.com/photos/stethoscope-doctor-nurse-hospital-6497490/ | orzalaga | Pixabay Content License | 1:19.4
+i660670.jpg | https://pixabay.com/photos/calendar-date-time-month-week-660670/ | tigerlily713 | Pixabay Content License | 0:12.3, 3:46.1
+i7951845.jpg | https://pixabay.com/photos/chairs-furniture-rows-conference-7951845/ | jhenning | Pixabay Content License | 3:05.1
+i928653.jpg | https://pixabay.com/photos/concern-hopital-room-bed-new-928653/ | corgaasbeek | Pixabay Content License | 0:49.8
+v131993.mp4 | https://pixabay.com/videos/id-131993/ | Dx21 | Pixabay Content License | 0:58.1
+v133898.mp4 | https://pixabay.com/videos/id-133898/ | Amorn_mimi | Pixabay Content License | 2:06.6
+v143376.mp4 | https://pixabay.com/videos/id-143376/ | Amorn_mimi | Pixabay Content License | 1:09.2, 1:24.0
+v149735.mp4 | https://pixabay.com/videos/id-149735/ | AnitaLB | Pixabay Content License | 0:48.5
+v15604.mp4 | https://pixabay.com/videos/id-15604/ | maraexsoft | Pixabay Content License | 2:22.3
+v172894.mp4 | https://pixabay.com/videos/id-172894/ | rashed7671 | Pixabay Content License | 0:54.5
+v174006.mp4 | https://pixabay.com/videos/id-174006/ | Amorn_mimi | Pixabay Content License | 3:09.7
+v197486.mp4 | https://pixabay.com/videos/id-197486/ | Roque_dg | Pixabay Content License | 1:39.9
+v197973.mp4 | https://pixabay.com/videos/id-197973/ | EnchantedStudios | Pixabay Content License | 0:56.9
+v197974.mp4 | https://pixabay.com/videos/id-197974/ | EnchantedStudios | Pixabay Content License | 3:07.1, 3:42.7
+v202987.mp4 | https://pixabay.com/videos/id-202987/ | Natures_Embrace | Pixabay Content License | 0:25.2
+v21222.mp4 | https://pixabay.com/videos/id-21222/ | ha11ok | Pixabay Content License | 1:30.6, 3:18.9
+v26452.mp4 | https://pixabay.com/videos/id-26452/ | MattHrusc | Pixabay Content License | 0:31.1, 3:53.8
+v266539.mp4 | https://pixabay.com/videos/id-266539/ | doktorkleinmusic | Pixabay Content License | 2:04.4
+v26732.mp4 | https://pixabay.com/videos/id-26732/ | lUQZ707 | Pixabay Content License | 1:45.5
+v33742.mp4 | https://pixabay.com/videos/id-33742/ | wollschu | Pixabay Content License | 1:28.8
+v49812.mp4 | https://pixabay.com/videos/id-49812/ | Hassas_Arts | Pixabay Content License | 1:40.8
+v5448.mp4 | https://pixabay.com/videos/id-5448/ | tommyvideo | Pixabay Content License | 1:43.5
+v68062.mp4 | https://pixabay.com/videos/id-68062/ | JustYøu | Pixabay Content License | 2:11.6, 2:41.4
+v86252.mp4 | https://pixabay.com/videos/id-86252/ | lumosajans | Pixabay Content License | 1:52.8
+v86257.mp4 | https://pixabay.com/videos/id-86257/ | lumosajans | Pixabay Content License | 0:13.8
+v87146.mp4 | https://pixabay.com/videos/id-87146/ | tolomedia43 | Pixabay Content License | 0:08.8
+v87592.mp4 | https://pixabay.com/videos/id-87592/ | oybekostanov | Pixabay Content License | 2:39.7
+
+== المؤثرات الصوتية ==
+machine_off, pop, tick, shock, notification, whoosh: مصاوبين بالكود (sante/scripts/sfx_mix.py)، ما فيهم حتى حقوق ديال شي واحد
