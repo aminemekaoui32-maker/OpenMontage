@@ -1,0 +1,6 @@
+[
+ {"category":"approval_policy","subject":"full run","decision":"Owner pre-authorised the whole run without gates (brief: work alone, never wait)"},
+ {"category":"render_runtime_selection","subject":"composition runtime","decision":"hyperframes","options_considered":["hyperframes","remotion","ffmpeg"],"reason":"Named explicitly by the owner"},
+ {"category":"voice_selection","subject":"Narration TTS provider","decision":"gemini-3.8-flash-tts / Mako","reason":"Named by the owner; API version pinned to v1beta because v1 returned 404"},
+ {"category":"font_selection","subject":"typeface","decision":"Changa Bold/ExtraBold for titles, captions and numbers","reason":"Owner-supplied and OFL; the three trial fonts do not allow public publishing"}
+]
