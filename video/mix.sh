@@ -1,7 +1,7 @@
 #!/bin/bash
 # final mix: voice + owner's music (ducked) + sfx -> two-pass loudnorm -14 LUFS / -1.5 dBTP
 cd "$(dirname "$0")/.."; D=165.3; F=assets/sfx; O=video/hyperframes/assets/mix.wav
-G="[1:a]atrim=0:$D,volume=${MV:--22}dB,afade=t=in:d=1,afade=t=out:st=163.3:d=2,aresample=48000[m];\
+G="[1:a]atrim=0:$D,volume=${MV:--17}dB,afade=t=in:d=1,afade=t=out:st=163.3:d=2,aresample=48000[m];\
 [0:a]aresample=48000,apad=whole_dur=$D,aformat=channel_layouts=stereo,asplit=2[v][k];[m][k]sidechaincompress=threshold=0.03:ratio=3:attack=25:release=450:makeup=1[md];\
 [2:a]atrim=0:3.6,highpass=f=120,volume=0dB,afade=t=out:st=2.4:d=1.2[w];\
 [3:a]volume=-9dB,adelay=85550:all=1[wh];[4:a]atrim=0:3,volume=-9dB,afade=t=out:st=1.6:d=1.4,adelay=110100:all=1[im];\
